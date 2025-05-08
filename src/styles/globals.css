@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap");
+
+/* Custom Font Faces */
+@font-face {
+  font-family: "Britti Sans";
+  src: url("/fonts/britti-sans-light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Britti Sans";
+  src: url("/fonts/britti-sans-regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Britti Sans";
+  src: url("/fonts/britti-sans-semi-bold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Britti Sans";
+  src: url("/fonts/britti-sans-bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Tailwind CSS */
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Custom Tailwind Variant */
+@custom-variant dark (&:is(.dark *));
+
+/* Theme Variables */
+@theme {
+  --color-foreground: #202020;
+  --color-background: #fcfcfc;
+
+  /* Font Families */
+  --font-chakra-petch: "Chakra Petch", sans-serif;
+  --font-britti-sans: "Britti Sans", sans-serif;
+}
+
+/* Base Layer */
+@layer base {
+  * {
+    @apply m-0 box-border p-0;
+  }
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-britti-sans relative font-light;
+  }
+}
