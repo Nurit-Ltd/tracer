@@ -35,8 +35,11 @@
 
 /* Theme Variables */
 @theme {
-  --color-foreground: #202020;
   --color-background: #fcfcfc;
+  --color-foreground: #202020;
+  --color-grey-100: #e8e8e8;
+  --color-wh-bg-nav: #dedede33;
+  --color-bk-bg-nav: #fcfcfc1a;
 
   /* Font Families */
   --font-chakra-petch: "Chakra Petch", sans-serif;
