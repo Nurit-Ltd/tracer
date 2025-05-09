@@ -30,6 +30,9 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+/* custom style*/
+@import "./home.css";
+
 /* Custom Tailwind Variant */
 @custom-variant dark (&:is(.dark *));
 
@@ -40,6 +43,9 @@
   --color-grey-100: #e8e8e8;
   --color-wh-bg-nav: #dedede33;
   --color-bk-bg-nav: #fcfcfc1a;
+
+  /* screens */
+  --breakpoint-1440: 1440px;
 
   /* Font Families */
   --font-chakra-petch: "Chakra Petch", sans-serif;
@@ -57,4 +63,8 @@
   body {
     @apply bg-background text-foreground font-britti-sans relative font-light;
   }
+}
+
+.container_fluid {
+  @apply 1440:mx-auto max-w-[1440px] px-4;
 }

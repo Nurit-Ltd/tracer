@@ -1,9 +1,12 @@
+import NavbarSection from "@/components/layouts/navbar";
+import HeroSection from "@/components/screens/home/hero";
+
 const HomePage = () => {
   return (
-    <div className="font-chakra-petch text-5xl font-semibold">
-      Infrastructure & Failure Prevention Services Review the efficiency of your
-      current setup and discover any actionable bottlenecks
-    </div>
+    <>
+      <NavbarSection />
+      <HeroSection />
+    </>
   );
 };
 

@@ -1,5 +1,4 @@
 import FooterSection from "@/components/layouts/footer";
-import NavbarSection from "@/components/layouts/navbar";
 import type { Metadata } from "next";
 import "../styles/globals.css";
 
@@ -17,9 +16,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body cz-shortcut-listen="true">
-        <header>
-          <NavbarSection />
-        </header>
         <main>{children}</main>
         <footer>
           <FooterSection />
