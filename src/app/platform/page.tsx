@@ -1,4 +1,5 @@
 import HeroPlatform from "@/components/screens/platform/hero-platform";
+import PlatformInsightsForAll from "@/components/screens/platform/platform-insights-for-all";
 import ScienceAiDawn from "@/components/screens/platform/science-ai-dawn";
 
 const PlatformPage = () => {
@@ -6,10 +7,7 @@ const PlatformPage = () => {
     <>
       <HeroPlatform />
       <ScienceAiDawn />
-      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Provident
-      numquam tempore, modi repudiandae sed soluta minima. Atque unde aliquid
-      cumque minus temporibus. Reprehenderit dolores delectus laudantium ratione
-      sint exercitationem et?
+      <PlatformInsightsForAll />
     </>
   );
 };
