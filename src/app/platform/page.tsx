@@ -1,5 +1,11 @@
+import HeroPlatform from "@/components/screens/platform/hero-platform";
+
 const PlatformPage = () => {
-  return <div>PlatformPage</div>;
+  return (
+    <>
+      <HeroPlatform />
+    </>
+  );
 };
 
 export default PlatformPage;
