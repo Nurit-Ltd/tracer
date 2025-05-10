@@ -9,6 +9,7 @@ const PipelineAnalytics = () => {
             Gain full visibility into pipeline performance, cost, usage and
              turn insights into better decisions.
           </h2>
+          card
           <div className="grid grid-cols-3 gap-x-6 gap-y-10">
             <div className="space-y-12 border border-[#E8E8E8] bg-[#FCFCFC] p-4">
               <Image
@@ -60,11 +61,10 @@ const PipelineAnalytics = () => {
               />
               <div className="space-y-2">
                 <h5 className="font-britti-sans text-foreground text-[32px] leading-[30px] font-normal tracking-[-1%]">
-                  Democratize pipeline knowledge
+                  Runtime Calculator
                 </h5>
                 <p className="font-britti-sans text-foreground text-sm leading-[17px] font-normal md:text-base">
-                  Share real-time pipeline status with all team member  for
-                  ultimate visibility
+                  Review when your pipeline will finish
                 </p>
               </div>
             </div>
@@ -72,8 +72,8 @@ const PipelineAnalytics = () => {
             <div></div>
             <div className="space-y-12 border border-[#E8E8E8] bg-[#FCFCFC] p-4">
               <Image
-                src={"/icons/platform/eye-pipeline.svg"}
-                alt={"eye-pipeline"}
+                src={"/icons/platform/calculator.svg"}
+                alt={"calculator"}
                 width={40}
                 height={40}
                 className="object-contain md:h-[56px] md:w-[56px]"
@@ -93,7 +93,7 @@ const PipelineAnalytics = () => {
             <div className="space-y-12 border border-[#E8E8E8] bg-[#FCFCFC] p-4">
               <Image
                 src={"/icons/platform/cloud.svg"}
-                alt={"eye-pipeline"}
+                alt={"cloud"}
                 width={40}
                 height={40}
                 className="object-contain md:h-[56px] md:w-[56px]"
@@ -112,7 +112,7 @@ const PipelineAnalytics = () => {
             <div className="space-y-12 border border-[#E8E8E8] bg-[#FCFCFC] p-4">
               <Image
                 src={"/icons/platform/camera-ph.svg"}
-                alt={"eye-pipeline"}
+                alt={"camera"}
                 width={40}
                 height={40}
                 className="object-contain md:h-[56px] md:w-[56px]"
