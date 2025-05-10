@@ -4,9 +4,9 @@ const PlatformInsightsForAll = () => {
   return (
     <section className="bg-[#202020]">
       <div className="relative mx-auto max-w-[1440px] overflow-hidden">
-        <div className="relative z-30 max-w-[685px] space-y-8 pt-[120px] pr-4 pl-4 md:space-y-10 md:pt-[56px] lg:pl-6">
+        <div className="relative z-30 max-w-[685px] space-y-8 pt-[120px] pr-4 pl-4 md:space-y-10 lg:pl-6 xl:pt-[56px]">
           <div className="space-y-4 md:space-y-2">
-            <h4 className="font-britti-sans text-background text-[32px] leading-[30px] font-normal tracking-[-2%] md:text-[40px] md:leading-[38px]">
+            <h4 className="font-britti-sans text-background max-w-[685px] text-[32px] leading-[30px] font-normal tracking-[-2%] md:text-[40px] md:leading-[38px]">
               One platform from monitoring to insights, for scientists to
               executives
             </h4>
