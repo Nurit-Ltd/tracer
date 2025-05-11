@@ -1,3 +1,5 @@
+import ImplementationCard from "./implementation-card";
+
 const OurImplementation = () => {
   return (
     <section>
@@ -5,8 +7,8 @@ const OurImplementation = () => {
         <div className="h-[880px] w-full bg-[url('/images/platform/line-bg-two.svg')] bg-cover bg-no-repeat">
           <div className="bg-foreground h-[45px] w-[33%] md:h-[54px]"></div>
           <div className="px-4 pt-[108px]">
-            <div className="flex items-end justify-between">
-              <h2 className="font-britti-sans text-foreground max-w-[835px] text-[96px] leading-[80px] font-normal tracking-[-4%]">
+            <div className="flex flex-col items-end justify-between lg:flex-row">
+              <h2 className="font-britti-sans text-foreground max-w-[835px] text-[40px] leading-[32px] font-normal tracking-[-4%] lg:text-[96px] lg:leading-[80px]">
                 Our Implementation takes 1 line of code
               </h2>
               <div className="space-y-2">
@@ -22,20 +24,7 @@ const OurImplementation = () => {
                 </p>
               </div>
             </div>
-            <div className="grid grid-cols-6 gap-6 pt-20">
-              <div></div>
-              <div></div>
-              <div></div>
-              <div></div>
-              <div className="flex h-[215px] items-center justify-center border p-4"></div>
-              <div className="flex h-[215px] items-center justify-center border p-4"></div>
-              <div className="flex h-[215px] items-center justify-center border p-4"></div>
-              <div className="flex h-[215px] items-center justify-center border p-4"></div>
-              <div className="flex h-[215px] items-center justify-center border p-4"></div>
-              <div></div>
-              <div></div>
-              <div className="flex h-[215px] items-center justify-center border p-4"></div>
-            </div>
+            <ImplementationCard />
           </div>
         </div>
       </div>
