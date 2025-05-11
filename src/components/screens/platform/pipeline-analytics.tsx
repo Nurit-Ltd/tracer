@@ -1,5 +1,5 @@
-import { pipelineAnalyticsData } from "@/data/pipelineAnalyticsData";
 import Image from "next/image";
+import PipelineAnalyticsCard from "./pipeline-analytics-card";
 
 const PipelineAnalytics = () => {
   return (
@@ -12,34 +12,20 @@ const PipelineAnalytics = () => {
             turn insights into better decisions.
           </h2>
 
-          <div className="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-            {pipelineAnalyticsData.map((item, index) =>
-              item ? (
-                <div
-                  key={index}
-                  className="flex flex-col justify-between space-y-12 border border-[#E8E8E8] bg-[#FCFCFC] p-4"
-                >
-                  <Image
-                    src={item.icon}
-                    alt={item.alt}
-                    width={40}
-                    height={40}
-                    className="object-contain md:h-[56px] md:w-[56px]"
-                    priority
-                  />
-                  <div className="space-y-2">
-                    <h5 className="font-britti-sans text-foreground text-[32px] leading-[30px] font-normal tracking-[-1%]">
-                      {item.title}
-                    </h5>
-                    <p className="font-britti-sans text-foreground text-sm leading-[17px] font-normal md:text-base">
-                      {item.description}
-                    </p>
-                  </div>
-                </div>
-              ) : (
-                <div key={index} className="hidden lg:block" />
-              ),
-            )}
+          <PipelineAnalyticsCard />
+
+          <div className="flex items-end justify-between">
+            <Image
+              src="/images/platform/pipeline-bottom.png"
+              alt="pipe-bottom"
+              width={600}
+              height={600}
+              className="h-[250px] w-[200px] sm:h-[400px] sm:w-[400px] lg:h-[600px] lg:w-[600px]"
+            />
+            <div className="flex flex-col items-end">
+              <div className="bg-foreground h-[45px] w-[112px] md:w-[458px] lg:h-[54px]"></div>
+              <div className="bg-foreground h-[55px] w-[133px] md:w-[529px] lg:h-[103px]"></div>
+            </div>
           </div>
         </div>
       </div>
