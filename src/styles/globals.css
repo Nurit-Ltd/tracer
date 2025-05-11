@@ -26,31 +26,9 @@
   font-style: normal;
 }
 
-/* Tailwind CSS */
-@import "tailwindcss";
-@import "tw-animate-css";
-
-/* custom style*/
-@import "./home.css";
-
-/* Custom Tailwind Variant */
-@custom-variant dark (&:is(.dark *));
-
-/* Theme Variables */
-@theme {
-  --color-background: #fcfcfc;
-  --color-foreground: #202020;
-  --color-grey-100: #e8e8e8;
-  --color-wh-bg-nav: #dedede33;
-  --color-bk-bg-nav: #fcfcfc1a;
-
-  /* screens */
-  --breakpoint-1440: 1440px;
-
-  /* Font Families */
-  --font-chakra-petch: "Chakra Petch", sans-serif;
-  --font-britti-sans: "Britti Sans", sans-serif;
-}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 /* Base Layer */
 @layer base {
@@ -61,10 +39,10 @@
     @apply scroll-smooth;
   }
   body {
-    @apply bg-background text-foreground font-britti-sans relative font-light;
+    @apply relative bg-background font-britti-sans font-light text-foreground;
   }
 }
 
 .container_fluid {
-  @apply 1440:mx-auto max-w-[1440px] px-4;
+  @apply max-w-[1440px] px-4 1440:mx-auto;
 }
