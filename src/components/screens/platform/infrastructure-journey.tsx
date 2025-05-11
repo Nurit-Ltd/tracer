@@ -1,12 +1,14 @@
+import PrimaryButton from "@/components/ui/primary-button";
+
 const InfrastructureJourney = () => {
   return (
     <section className="bg-foreground">
       <div className="container_fluid">
         <div className="py-4">
           <div className="border border-[#404040]">
-            <div className="flex items-start justify-between p-6">
+            <div className="flex flex-col items-start justify-between gap-8 p-6 lg:flex-row lg:gap-0">
               <div className="space-y-4">
-                <h3 className="font-britti-sans text-background max-w-[680px] text-[56px] leading-[48px] font-normal tracking-[-2%]">
+                <h3 className="font-britti-sans text-background max-w-[680px] text-[32px] leading-[30px] font-normal tracking-[-2%] lg:text-[56px] lg:leading-[48px]">
                   Your partner in every step  of your infrastructure journey
                 </h3>
                 <p className="font-britti-sans text-background max-w-[552px] text-sm leading-[17px] font-normal md:text-base">
@@ -15,6 +17,7 @@ const InfrastructureJourney = () => {
                   partner for your shift to digital and AI.
                 </p>
               </div>
+              <PrimaryButton title="See our Technology" />
             </div>
           </div>
         </div>

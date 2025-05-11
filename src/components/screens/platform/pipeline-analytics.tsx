@@ -23,8 +23,8 @@ const PipelineAnalytics = () => {
               className="h-[250px] w-[200px] sm:h-[400px] sm:w-[400px] lg:h-[550px] lg:w-[600px]"
             />
             <div className="flex flex-col items-end">
-              <div className="bg-foreground h-[45px] w-[112px] md:w-[458px] lg:h-[54px]"></div>
-              <div className="bg-foreground h-[55px] w-[133px] md:w-[529px] lg:h-[103px]"></div>
+              <div className="bg-foreground h-[45px] w-[112px] md:w-[290px] lg:h-[54px] xl:w-[458px]"></div>
+              <div className="bg-foreground h-[55px] w-[133px] md:w-[330px] lg:h-[103px] xl:w-[529px]"></div>
             </div>
           </div>
         </div>
