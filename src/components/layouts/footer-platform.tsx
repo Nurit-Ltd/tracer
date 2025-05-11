@@ -1,3 +1,6 @@
+"use client";
+
+import { footerLinks } from "@/data/footerLinks";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -5,7 +8,7 @@ const FooterPlatform = () => {
   return (
     <footer className="bg-[#FCFCFC]">
       <div className="container_fluid">
-        <div className="flex gap-[120px] pb-[160px] pt-8">
+        <div className="relative flex flex-col gap-12 pb-[72px] pt-8 md:flex-row md:gap-[120px] md:pb-[160px]">
           <Link href={"/"}>
             <Image
               src={"/images/platform/logo-footer.svg"}
@@ -14,56 +17,43 @@ const FooterPlatform = () => {
               height={20}
             />
           </Link>
-          <div className="flex gap-[56px]">
-            <div className="space-y-10">
-              <span className="font-chakra-petch text-sm uppercase leading-[19px] tracking-[-1%] text-[#868686]">
-                Company
-              </span>
-              <ul className="space-y-1">
-                <li>
-                  <Link
-                    href={"#"}
-                    className="font-britti-sans text-xl font-normal leading-[22px] tracking-[-2%] text-foreground duration-300 hover:text-[#868686]"
-                  >
-                    About
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href={"#"}
-                    className="font-britti-sans text-xl font-normal leading-[22px] tracking-[-2%] text-foreground duration-300 hover:text-[#868686]"
-                  >
-                    Blog
-                  </Link>
-                </li>
-              </ul>
-            </div>
-            <div className="space-y-10">
-              <span className="font-chakra-petch text-sm uppercase leading-[19px] tracking-[-1%] text-[#868686]">
-                Product
-              </span>
-              <ul className="space-y-1">
-                <li>
-                  <Link
-                    href={"#"}
-                    className="font-britti-sans text-xl font-normal leading-[22px] tracking-[-2%] text-foreground duration-300 hover:text-[#868686]"
-                  >
-                    Platform
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    href={"#"}
-                    className="font-britti-sans text-xl font-normal leading-[22px] tracking-[-2%] text-foreground duration-300 hover:text-[#868686]"
-                  >
-                    Changelog
-                  </Link>
-                </li>
-              </ul>
-            </div>
+          <div className="flex gap-4 md:gap-[56px]">
+            {footerLinks.map((section) => (
+              <div key={section.title} className="space-y-10">
+                <span className="font-chakra-petch text-sm uppercase leading-[19px] tracking-[-1%] text-[#868686]">
+                  {section.title}
+                </span>
+                <ul className="space-y-1">
+                  {section.links.map((link) => (
+                    <li key={link.name}>
+                      <Link
+                        href={link.href}
+                        className="font-britti-sans text-base font-normal leading-[18px] tracking-[-2%] text-foreground duration-300 hover:text-[#868686] md:text-xl md:leading-[22px]"
+                      >
+                        {link.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className="absolute bottom-4 right-4 md:bottom-auto md:top-8">
+            <button
+              onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+              className="flex items-center gap-1 font-chakra-petch text-sm font-normal text-foreground transition-colors"
+            >
+              BACK TO TOP
+              <Image
+                src={"/icons/platform/top-arrow.svg"}
+                alt="top-arrow"
+                width={10}
+                height={10}
+              />
+            </button>
           </div>
         </div>
-        <div className="flex items-center justify-between border-t border-[#E8E8E8] py-3">
+        <div className="flex flex-col justify-between gap-6 border-t border-[#E8E8E8] py-3 md:flex-row md:items-center md:gap-2">
           <p className="font-britti-sans text-sm font-normal leading-[100%] text-[#868686]">
             {" "}
             2025 Tracer.cloud Inc | A US Delaware Corporation, registered at 9
@@ -73,6 +63,14 @@ const FooterPlatform = () => {
             made by tonik
           </p>
         </div>
+      </div>
+      <div className="relative h-12 w-full">
+        <Image
+          src="/images/platform/footer-bg.png"
+          alt="logo-footer"
+          fill
+          className="object-cover"
+        />
       </div>
     </footer>
   );
