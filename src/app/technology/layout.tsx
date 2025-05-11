@@ -1,3 +1,4 @@
+import NavbarSection from "@/components/screens/technology/navbar";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -13,7 +14,9 @@ export default function TechnologyLayout({
 }) {
   return (
     <>
-      <header className="bg-amber-700">header for technology</header>
+      <header>
+        <NavbarSection />
+      </header>
       <section>{children}</section>
       <footer>footer for technology</footer>
     </>
