@@ -5,7 +5,7 @@ const ScienceAiDawn = () => {
   return (
     <section>
       <div className="container_fluid">
-        <div className="h-[800px] w-full bg-amber-200 bg-[url('/images/platform/line-bg-one.svg')] bg-cover bg-no-repeat lg:h-[500px] xl:h-[483px]">
+        <div className="h-[800px] w-full bg-[url('/images/platform/line-bg-one.svg')] bg-cover bg-no-repeat lg:h-[500px] xl:h-[483px]">
           <div className="pt-10 lg:pt-[70px]">
             <h4 className="font-britti-sans text-foreground max-w-[453px] text-[32px] leading-[30px] font-normal tracking-[-2%] lg:text-[40px] lg:leading-[38px]">
               The dawn of AI in science requires a new approach
