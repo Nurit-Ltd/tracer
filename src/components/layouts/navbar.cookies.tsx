@@ -3,8 +3,6 @@
 import Link from "next/link";
 import { CookieNavData } from "../../data/CookieNavData";
 import Image from "next/image";
-import { useState } from "react";
-import CookiePageMobileNav from "./mobileNav.cookies";
 import {
   Sheet,
   SheetContent,
@@ -14,8 +12,6 @@ import {
 } from "@/components/ui/sheet";
 
 const CookiePageNav = () => {
-  const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
-
   return (
     <>
       <header className="container_fluid fixed left-1/2 top-4 z-40 w-full -translate-x-1/2">
@@ -94,9 +90,6 @@ const CookiePageNav = () => {
           </div>
         </div>
       </header>
-      {isMobileMenuOpen && (
-        <CookiePageMobileNav setMobileMenuOpen={setMobileMenuOpen} />
-      )}
     </>
   );
 };

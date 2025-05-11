@@ -1,5 +1,11 @@
+import CookiePageSection from "@/components/screens/cookies/cookiePage";
+
 const CookiesPage = () => {
-  return <div>CookiesPage</div>;
+  return (
+    <>
+      <CookiePageSection />
+    </>
+  );
 };
 
 export default CookiesPage;

@@ -1,3 +1,4 @@
+import CookiePageFooter from "@/components/layouts/footer.cookie";
 import CookiePageNav from "@/components/layouts/navbar.cookies";
 import { Metadata } from "next";
 
@@ -16,7 +17,7 @@ export default function CookiesLayout({
     <>
       <CookiePageNav />
       <section>{children}</section>
-      <footer>footer for cookies</footer>
+      <CookiePageFooter />
     </>
   );
 }
