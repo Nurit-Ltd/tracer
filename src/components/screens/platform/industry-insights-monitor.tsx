@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const IndustryInsightsMonitor = () => {
   return (
     <section>
@@ -10,10 +12,58 @@ const IndustryInsightsMonitor = () => {
               </h5>
             </div>
             <div className="flex gap-2">
-              <div className="w-[16.47%] border">16.47%</div>
-              <div className="w-[19.07%] border">19.07%</div>
-              <div className="w-[27.82%] border">27.82%</div>
-              <div className="w-[36.63%] border">36.63%</div>
+              <div className="h-fit w-full space-y-2 md:w-[16.47%]">
+                <Image
+                  src="/images/platform/automotive.webp"
+                  alt="automotive-img"
+                  width={288}
+                  height={166}
+                  className="object-contain md:h-[382px] md:w-full"
+                  priority
+                />
+                <h4 className="text-foreground font-britti-sans text-[40px] leading-[38px] font-normal tracking-[-2%]">
+                  Automotive
+                </h4>
+              </div>
+              <div className="w-full space-y-2 md:w-[19.07%]">
+                <Image
+                  src="/images/platform/computational.webp"
+                  alt="automotive-img"
+                  width={288}
+                  height={136}
+                  className="object-contain md:h-[172px] md:w-full"
+                  priority
+                />
+                <h4 className="text-foreground font-britti-sans text-[40px] leading-[38px] font-normal tracking-[-2%]">
+                  Computational Fluid Dynamic
+                </h4>
+              </div>
+              <div className="w-full space-y-2 md:w-[27.82%]">
+                <Image
+                  src="/images/platform/pharm.webp"
+                  alt="automotive-img"
+                  width={288}
+                  height={136}
+                  className="object-contain md:h-[550px] md:w-full"
+                  priority
+                />
+                <h4 className="text-foreground font-britti-sans text-[40px] leading-[38px] font-normal tracking-[-2%]">
+                  Pharma & Biotech
+                </h4>
+              </div>
+              <div className="w-full space-y-2 md:w-[36.63%]">
+                <Image
+                  src="/images/platform/aerospace.webp"
+                  alt="aerospace-img"
+                  width={288}
+                  height={136}
+                  className="object-contain md:h-[332px] md:w-full"
+                  priority
+                />
+                <h4 className="text-foreground font-britti-sans text-[40px] leading-[38px] font-normal tracking-[-2%]">
+                  Pharma & Biotech
+                </h4>
+              </div>
             </div>
           </div>
         </div>
