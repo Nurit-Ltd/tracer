@@ -1,4 +1,5 @@
 import HeroPlatform from "@/components/screens/platform/hero-platform";
+import IndustryInsightsMonitor from "@/components/screens/platform/industry-insights-monitor";
 import InfrastructureJourney from "@/components/screens/platform/infrastructure-journey";
 import OurImplementation from "@/components/screens/platform/our-implementation";
 import PipelineAnalytics from "@/components/screens/platform/pipeline-analytics";
@@ -14,6 +15,7 @@ const PlatformPage = () => {
       <PipelineAnalytics />
       <InfrastructureJourney />
       <OurImplementation />
+      <IndustryInsightsMonitor />
     </>
   );
 };
