@@ -19,8 +19,8 @@ const PipelineAnalytics = () => {
               src="/images/platform/pipeline-bottom.png"
               alt="pipe-bottom"
               width={600}
-              height={600}
-              className="h-[250px] w-[200px] sm:h-[400px] sm:w-[400px] lg:h-[600px] lg:w-[600px]"
+              height={550}
+              className="h-[250px] w-[200px] sm:h-[400px] sm:w-[400px] lg:h-[550px] lg:w-[600px]"
             />
             <div className="flex flex-col items-end">
               <div className="bg-foreground h-[45px] w-[112px] md:w-[458px] lg:h-[54px]"></div>
