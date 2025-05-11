@@ -1,6 +1,6 @@
 # Tracer Website
 
-A modern web application for monitoring and fixing broken bioinformatics pipelines, built with Next.js 15 and TypeScript.
+A modern web application for monitoring and fixing broken bioinformatics pipelines, built with Next.js 15 and ts.
 
 ## Executive Summary
 
