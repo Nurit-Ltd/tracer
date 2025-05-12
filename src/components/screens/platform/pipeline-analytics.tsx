@@ -5,7 +5,7 @@ const PipelineAnalytics = () => {
   return (
     <section className="border-t border-[#E8E8E8]">
       <div className="mx-auto max-w-[1440px]">
-        <div className="px-4 pt-[127px]">
+        <div className="px-4 pt-[56px] md:pt-[127px]">
           <h2 className="font-britti-sans text-[40px] font-normal leading-[32px] tracking-[-4%] text-foreground lg:text-[96px] lg:leading-[80px]">
             Gain full visibility into pipeline performance, cost, usage and
             <br className="hidden md:block" />

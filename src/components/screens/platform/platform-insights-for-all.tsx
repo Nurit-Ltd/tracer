@@ -1,4 +1,5 @@
 import PrimaryButton from "@/components/ui/primary-button";
+import Image from "next/image";
 import InsightsCard from "./insights-card";
 
 const PlatformInsightsForAll = () => {
@@ -23,7 +24,14 @@ const PlatformInsightsForAll = () => {
         <InsightsCard />
 
         <div className="absolute right-[-100px] top-[-60px] sm:right-[-130px] sm:top-[-120px] md:right-[-300px] lg:right-[-250px] xl:right-0">
-          <img src="/images/platform/insights-bg.svg" alt="insight" />
+          <Image
+            src="/images/platform/insights-bg.svg"
+            alt="insight"
+            width={0}
+            height={0}
+            sizes="100vw"
+            style={{ width: "auto", height: "auto" }}
+          />
         </div>
       </div>
     </section>
