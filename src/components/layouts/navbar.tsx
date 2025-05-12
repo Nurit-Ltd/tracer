@@ -17,11 +17,11 @@ const NavbarSection = ({ className }: { className?: string }) => {
   return (
     <header
       className={cn(
-        "fixed inset-x-4 top-4 z-[999] bg-background/10 py-2 text-background backdrop-blur-md",
+        "container_fluid fixed inset-x-4 top-4 z-[999] bg-background/10 py-2 text-background backdrop-blur-md",
         className,
       )}
     >
-      <div className="container_fluid flex items-center justify-between">
+      <div className="flex items-center justify-between">
         <Link href="/">
           <Image
             src="/icons/logo-txt.svg"
