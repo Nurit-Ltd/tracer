@@ -5,7 +5,7 @@ const PersonalizedDemo = () => {
   return (
     <section>
       <div className="mx-auto max-w-[1440px]">
-        <div className="pt-16">
+        <div className="pt-6 sm:pt-16">
           <div className="px-4">
             <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end sm:gap-2 xl:gap-0">
               <div className="space-y-2 md:space-y-4">
