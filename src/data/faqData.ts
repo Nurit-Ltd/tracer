@@ -13,32 +13,33 @@ export const faqData: FaqItem[] = [
   },
   {
     id: "002",
-    question: "How secure is my data with Tracer?",
+    question: "What type of analyses or indications do you support?",
     answer:
-      "Tracer prioritizes security with encrypted data transfers, secure storage practices, and strict access control protocols.",
+      "We are not a workflow automation company or no-code solutions. At Tracer, we believe that as scientific companies are turning into software companies, scientists are becoming software engineers. They want ultimate flexibility to run their pipelines where they want and in whatever configuration they want. Tracer runs in the background as part of any pipeline you run, similar to observability for cloud engineering.",
   },
   {
     id: "003",
-    question: "Can I integrate Tracer into my existing workflows?",
+    question: "Is my data secure?",
     answer:
-      "Yes, Tracer is designed to integrate easily with your current pipeline and tools.",
+      "We are not a workflow automation company or no-code solutions. At Tracer, we believe that as scientific companies are turning into software companies, scientists are becoming software engineers. They want ultimate flexibility to run their pipelines where they want and in whatever configuration they want. Tracer runs in the background as part of any pipeline you run, similar to observability for cloud engineering.",
   },
   {
     id: "004",
-    question: "Is Tracer suitable for startups?",
+    question: "How long does it take to set up Tracer?",
     answer:
-      "Absolutely. Tracer offers scalable options for both startups and large enterprises.",
+      "We are not a workflow automation company or no-code solutions. At Tracer, we believe that as scientific companies are turning into software companies, scientists are becoming software engineers. They want ultimate flexibility to run their pipelines where they want and in whatever configuration they want. Tracer runs in the background as part of any pipeline you run, similar to observability for cloud engineering.",
   },
   {
     id: "005",
-    question: "Do you offer customer support?",
+    question: "How are you different from other observability companies?",
     answer:
-      "Yes, we offer 24/7 support and a dedicated onboarding team to help you get started.",
+      "We are not a workflow automation company or no-code solutions. At Tracer, we believe that as scientific companies are turning into software companies, scientists are becoming software engineers. They want ultimate flexibility to run their pipelines where they want and in whatever configuration they want. Tracer runs in the background as part of any pipeline you run, similar to observability for cloud engineering.",
   },
   {
     id: "006",
-    question: "What makes Tracer different from competitors?",
+    question:
+      "Why do you need to go to the Operating System(OS) to collect the information about the pipelines?",
     answer:
-      "Tracer focuses on flexibility and real-time observability, making it ideal for scientific and engineering workflows.",
+      "We are not a workflow automation company or no-code solutions. At Tracer, we believe that as scientific companies are turning into software companies, scientists are becoming software engineers. They want ultimate flexibility to run their pipelines where they want and in whatever configuration they want. Tracer runs in the background as part of any pipeline you run, similar to observability for cloud engineering.",
   },
 ];

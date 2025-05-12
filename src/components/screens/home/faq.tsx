@@ -18,13 +18,13 @@ const Faq = () => {
           {faqData.map((item: FaqItem, index: number) => (
             <div
               key={item.id}
-              className={`cursor-pointer border-b border-[#404040] py-4 pr-6 ${
+              className={`cursor-pointer border-b border-[#404040] py-3 md:py-4 md:pr-6 ${
                 index === 0 ? "border-t" : ""
               }`}
               onClick={() => toggleIndex(index)}
             >
-              <div className="flex items-start justify-between gap-5">
-                <div className="flex gap-[100px]">
+              <div className="flex justify-between gap-5">
+                <div className="flex gap-10 xl:gap-[100px]">
                   <span className="font-chakra-petch text-base font-normal uppercase leading-[19px] tracking-[-1%] text-background">
                     {item.id}
                   </span>
@@ -61,14 +61,16 @@ const Faq = () => {
                   )}
                 </div>
               </div>
-              <div className="md:hidden">
-                <h4 className="font-semibold">{item.question}</h4>
+              <div className="mt-8 w-[88%] md:hidden">
+                <p className="font-britti-sans text-base font-normal leading-[16px] text-background">
+                  {item.question}
+                </p>
                 <div
                   className={`overflow-hidden transition-all duration-500 ${
-                    openIndex === index ? "mt-4 max-h-[500px]" : "max-h-0"
+                    openIndex === index ? "mt-3 max-h-[500px]" : "max-h-0"
                   }`}
                 >
-                  <p className="max-w-[760px] text-sm text-gray-300">
+                  <p className="font-britti-sans text-sm font-normal leading-[16px] text-background">
                     {item.answer}
                   </p>
                 </div>
