@@ -5,7 +5,7 @@ const IndustryInsightsMonitor = () => {
   return (
     <section className="border-b border-[#E8E8E8]">
       <div className="container_fluid">
-        <div className="h-auto w-full bg-[url('/images/platform/line-bg-two.svg')] bg-cover bg-no-repeat xl:h-[790px]">
+        <div className="h-auto w-full bg-[url('/images/platform/line-bg-two.svg')] bg-cover bg-center bg-no-repeat xl:h-[790px]">
           <div className="space-y-6 pb-10 pt-10 md:space-y-[18px] md:pb-12 md:pt-12 xl:pb-0">
             <div>
               <h5 className="text-start font-britti-sans text-xl font-normal leading-[20px] tracking-[-1%] text-foreground md:text-right md:text-[32px] md:leading-[30px]">

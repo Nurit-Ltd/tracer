@@ -27,6 +27,7 @@ const PersonalizedDemo = () => {
               objectFit="cover"
               priority
             />
+            <div className="absolute right-0 top-0 h-[45px] w-[31%] bg-[#FCFCFC] md:h-[54px]"></div>
           </div>
         </div>
       </div>
