@@ -8,7 +8,7 @@ const FooterPlatform = () => {
   return (
     <footer className="bg-[#FCFCFC]">
       <div className="container_fluid">
-        <div className="relative flex flex-col gap-12 pb-[72px] pt-8 md:flex-row md:gap-[120px] md:pb-[160px]">
+        <div className="relative flex flex-col gap-12 pb-[72px] pt-8 md:flex-row md:pb-[160px] lg:gap-[120px]">
           <Link href={"/"}>
             <Image
               src={"/images/platform/logo-footer.svg"}
@@ -53,7 +53,7 @@ const FooterPlatform = () => {
             </button>
           </div>
         </div>
-        <div className="flex flex-col justify-between gap-6 border-t border-[#E8E8E8] py-3 md:flex-row md:items-center md:gap-2">
+        <div className="flex flex-col justify-between gap-6 border-t border-[#E8E8E8] py-3 md:items-center lg:flex-row lg:gap-2">
           <p className="font-britti-sans text-sm font-normal leading-[100%] text-[#868686]">
             {" "}
             2025 Tracer.cloud Inc | A US Delaware Corporation, registered at 9
