@@ -1,0 +1,11 @@
+<svg width="716" height="2766" viewBox="0 0 716 2766" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="715" height="2765" stroke="#404040"/>
+<rect x="56.5" y="16.5" width="603" height="603" fill="#202020"/>
+<rect x="56.5" y="16.5" width="603" height="603" stroke="#404040"/>
+<path d="M40 2764L40 2.98e-06" stroke="#404040"/>
+<path d="M676 2764L676 2.98e-06" stroke="#404040"/>
+<path d="M40 612V636H64" stroke="#FCFCFC"/>
+<path d="M676 612V636H652" stroke="#FCFCFC"/>
+<path d="M676 24.5V0.5H652" stroke="#FCFCFC"/>
+<path d="M40 24.5V0.5H64" stroke="#FCFCFC"/>
+</svg>
