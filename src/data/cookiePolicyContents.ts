@@ -27,6 +27,10 @@ interface CookiePolicyContents {
     defTitle: string;
     list: Definition[];
   };
+  typesOfCookiesWeUse: {
+    title: string;
+    description: string;
+  };
   cookieTypes: CookieType[];
   yourChoices: string;
   contact: Contact;
@@ -56,6 +60,12 @@ We do not store sensitive personal information, such as mailing addresses, accou
       },
     ],
   },
+  typesOfCookiesWeUse: {
+    title: "Type of Cookies We Use",
+    description: `Cookies can be "Persistent" or "Session" Cookies. Persistent Cookies remain on your personal computer or mobile device when You go offline, while Session Cookies are deleted as soon as You close your web browser.
+We use both session and persistent Cookies for the purposes set out below:`,
+  },
+
   cookieTypes: [
     {
       title: "Necessary / Essential Cookies",
@@ -83,7 +93,7 @@ We do not store sensitive personal information, such as mailing addresses, accou
       type: "Persistent Cookies",
       administeredBy: "Third-Parties",
       purpose:
-        "These Cookies are used to track information about traffic to the Website and how users use the Website. The information gathered via these Cookies may directly or indirectly identify you as an individual visitor. This is because the information collected is typically linked to a pseudonymous identifier associated with the device you use to access the Website.",
+        "These Cookies are used to track information about traffic to the Website and how users use the Website. The information gathered via these Cookies may directly or indirectly identify you as an individual visitor. This is because the information collected is typically linked to a pseudonymous identifier associated with the device you use to access the Website. We may also use these Cookies to test new advertisements, pages, features or new functionality of the Website to see how our users react to them.",
     },
   ],
   yourChoices: `If You prefer to avoid the use of Cookies on the Website, first You must disable the use of Cookies in your browser and then delete the Cookies saved in your browser associated with this website. You may use this option for preventing the use of Cookies at any time.

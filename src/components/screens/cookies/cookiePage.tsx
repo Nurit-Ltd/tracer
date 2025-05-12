@@ -6,6 +6,7 @@ const CookiePageSection = () => {
     updatedDate,
     intro,
     definitions,
+    typesOfCookiesWeUse,
     cookieTypes,
     yourChoices,
     contact,
@@ -32,17 +33,17 @@ const CookiePageSection = () => {
           </section>
 
           <section>
-            <h3 className="text-2xl font-normal md:text-4xl">
+            <h3 className="text-2xl font-normal md:text-[40px]">
               Interpretation and Definitions
             </h3>
 
             <div className="mt-4">
-              <h4 className="text-xl md:text-2xl">Interpretation</h4>
+              <h4 className="text-xl md:text-[32px]">Interpretation</h4>
               <p className="mt-2">{definitions.interpretation}</p>
             </div>
 
             <div className="mt-6">
-              <h4 className="text-xl md:text-2xl">Definitions</h4>
+              <h4 className="text-xl md:text-[32px]">Definitions</h4>
 
               <p className="mt-2">{definitions.defTitle}</p>
               <ul className="list-disc pl-5">
@@ -54,10 +55,16 @@ const CookiePageSection = () => {
           </section>
 
           <section>
-            <h3 className="text-2xl font-normal md:text-4xl">
+            <h3 className="text-2xl font-normal md:text-[40px]">
               The Use of the Cookies
             </h3>
 
+            <div className="mt-6">
+              <h4 className="text-xl md:text-[32px]">
+                {typesOfCookiesWeUse.title}
+              </h4>
+              <p className="mt-3 md:mt-4">{typesOfCookiesWeUse.description}</p>
+            </div>
             {cookieTypes.map((cookie, index) => (
               <div key={index} className="mt-6">
                 <h4 className="text-lg font-medium md:text-xl">
@@ -73,14 +80,14 @@ const CookiePageSection = () => {
           </section>
 
           <section>
-            <h3 className="text-2xl font-normal md:text-4xl">
+            <h3 className="text-2xl font-normal md:text-[40px]">
               Your Choices Regarding Cookies
             </h3>
             <p className="mt-4 whitespace-pre-line">{yourChoices}</p>
           </section>
 
           <section>
-            <h3 className="text-2xl font-normal md:text-4xl">Contact Us</h3>
+            <h3 className="text-2xl font-normal md:text-[40px]">Contact Us</h3>
             <p className="mt-4">{contact.message}</p>
             <ul className="mt-2 list-disc pl-5">
               {contact.list.map((item, index) => (
