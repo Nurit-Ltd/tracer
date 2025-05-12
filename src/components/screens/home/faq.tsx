@@ -1,6 +1,7 @@
 "use client";
 
 import { faqData, FaqItem } from "@/data/faqData";
+import Image from "next/image";
 import { useState } from "react";
 
 const Faq = () => {
@@ -23,23 +24,41 @@ const Faq = () => {
               onClick={() => toggleIndex(index)}
             >
               <div className="flex items-start justify-between gap-5">
-                <div className="flex gap-10">
-                  <span>{item.id}</span>
+                <div className="flex gap-[100px]">
+                  <span className="font-chakra-petch text-base font-normal uppercase leading-[19px] tracking-[-1%] text-background">
+                    {item.id}
+                  </span>
                   <div className="hidden md:block">
-                    <h4 className="font-semibold">{item.question}</h4>
+                    <p className="font-britti-sans text-[24px] font-normal leading-[24px] tracking-[-1%] text-background">
+                      {item.question}
+                    </p>
                     <div
                       className={`overflow-hidden transition-all duration-500 ${
                         openIndex === index ? "mt-4 max-h-[500px]" : "max-h-0"
                       }`}
                     >
-                      <p className="max-w-[760px] text-sm text-gray-300">
+                      <p className="max-w-[763px] font-britti-sans text-base font-normal leading-[17px] text-background">
                         {item.answer}
                       </p>
                     </div>
                   </div>
                 </div>
                 <div className="pt-1">
-                  {openIndex === index ? <div>a</div> : <div>a</div>}
+                  {openIndex === index ? (
+                    <Image
+                      src={"/icons/down-arrow-faq.svg"}
+                      alt="down-arrow"
+                      width={24}
+                      height={24}
+                    />
+                  ) : (
+                    <Image
+                      src={"/icons/right-arrow-faq.svg"}
+                      alt="down-arrow"
+                      width={24}
+                      height={24}
+                    />
+                  )}
                 </div>
               </div>
               <div className="md:hidden">
