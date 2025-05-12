@@ -17,7 +17,7 @@ const NavbarSection = ({ className }: { className?: string }) => {
   return (
     <header
       className={cn(
-        "container_fluid fixed inset-x-4 top-4 z-[999] bg-background/10 py-2 text-background backdrop-blur-md",
+        "container_fluid fixed inset-x-4 top-4 z-[999] bg-background/10 py-2 text-background backdrop-blur-md transition-all duration-300 ease-in-out hover:text-gray-300",
         className,
       )}
     >
@@ -43,7 +43,7 @@ const NavbarSection = ({ className }: { className?: string }) => {
             <Link
               role="button"
               href="#"
-              className="bg-background px-8 py-3 text-foreground"
+              className="bg-background px-8 py-3 text-foreground transition-all duration-300 ease-in-out hover:bg-gray-300"
             >
               Get a Demo
             </Link>
