@@ -1,3 +1,4 @@
+import PrimaryButton from "@/components/ui/primary-button";
 import Image from "next/image";
 
 const InfrastructureReview = () => {
@@ -41,8 +42,17 @@ const InfrastructureReview = () => {
               </div>
               <div className="flex items-start justify-between py-4">
                 <div className="space-y-2">
-                  <h4>Computational Infrastructure Assessment</h4>
+                  <h4 className="max-w-[490px] font-britti-sans text-[40px] font-normal leading-[38px] tracking-[-2%] text-foreground">
+                    Computational Infrastructure Assessment
+                  </h4>
+                  <p className="max-w-[490px] font-britti-sans text-sm font-normal leading-[17px] text-foreground md:text-base">
+                    Gain full-stack visibility into the efficiency of your AI
+                    and computational biology workflows focusing on usage,
+                    computational bottlenecks, costs, and speed. Assess which
+                    workloads do not run at peak efficiency
+                  </p>
                 </div>
+                <PrimaryButton title="Get a Demo" />
               </div>
             </div>
           </div>
