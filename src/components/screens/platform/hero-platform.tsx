@@ -12,16 +12,17 @@ const HeroPlatform = () => {
             width={1400}
           />
         </div>
-        <div className="md:hidden">
+        <div className="relative md:hidden">
           <Image
             src={"/images/platform/hero-sm.png"}
             alt="plat-hero"
             height={461}
             width={855}
           />
+          <div className="absolute bottom-0 right-0 h-[105px] w-[28%] bg-[#FCFCFC] sm:w-[35%] [@media(min-width:375px)]:h-[130px]"></div>
         </div>
       </div>
-      <div className="relative flex flex-col gap-8 border-b border-[#E8E8E8] bg-[#FCFCFC] pb-[70px] md:mt-0 md:flex-row xl:gap-5">
+      <div className="relative mt-[-60px] flex flex-col gap-8 border-b border-[#E8E8E8] bg-[#FCFCFC] pb-[70px] md:mt-0 md:flex-row xl:gap-5">
         <div className="hidden md:block">
           <Image
             src={"/images/platform/hero-two-bg.png"}
@@ -32,7 +33,7 @@ const HeroPlatform = () => {
         </div>
 
         <div className="mx-auto max-w-[1440px] xl:pr-2 [@media(min-width:1380px)]:pr-20">
-          <div className="h-fit pl-4 pr-4 pt-[70px] md:pl-0 md:pr-4 xl:pr-2">
+          <div className="h-fit pl-4 pr-4 pt-8 sm:pt-[70px] md:pl-0 md:pr-4 xl:pr-2">
             <div className="max-w-[890px] space-y-4 lg:space-y-6">
               <p className="font-chakra-petch text-sm font-normal uppercase tracking-[-1%] text-foreground md:text-base">
                 _TRACER PLATFORM
