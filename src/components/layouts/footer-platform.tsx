@@ -8,7 +8,7 @@ const FooterPlatform = () => {
   return (
     <footer className="bg-[#FCFCFC]">
       <div className="container_fluid">
-        <div className="relative flex flex-col gap-12 pb-[72px] pt-8 md:flex-row md:pb-[160px] lg:gap-[120px]">
+        <div className="relative flex flex-col gap-12 pb-[100px] pt-8 md:flex-row md:pb-[160px] lg:gap-[120px]">
           <Link href={"/"}>
             <Image
               src={"/images/platform/logo-footer.svg"}
@@ -17,7 +17,7 @@ const FooterPlatform = () => {
               height={20}
             />
           </Link>
-          <div className="flex gap-4 md:gap-[56px]">
+          <div className="flex gap-4 sm:gap-[56px]">
             {footerLinks.map((section) => (
               <div key={section.title} className="space-y-10">
                 <span className="font-chakra-petch text-sm uppercase leading-[19px] tracking-[-1%] text-[#868686]">
@@ -41,11 +41,11 @@ const FooterPlatform = () => {
           <div className="absolute bottom-4 right-4 md:bottom-auto md:top-8">
             <button
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-              className="flex items-center gap-1 font-chakra-petch text-sm font-normal text-foreground transition-colors"
+              className="flex items-center gap-1 font-chakra-petch text-sm font-normal text-foreground duration-500 ease-in-out hover:scale-110"
             >
               BACK TO TOP
               <Image
-                src={"/icons/platform/top-arrow.svg"}
+                src="/icons/platform/top-arrow.svg"
                 alt="top-arrow"
                 width={10}
                 height={10}
