@@ -11,12 +11,13 @@ const CookiePageFooter = () => {
             <Link href={"/"}>
               <Image
                 src={"/images/tracer-logo.svg"}
+                alt="Tracer logo"
                 width={123}
                 height={29}
-                alt="Tracer logo"
-                priority
+                priority={false}
               />
             </Link>
+
             <div className="flex gap-4 md:gap-14">
               <div className="">
                 <p className="text-normal font-chakra-petch text-sm uppercase leading-[1.3em] tracking-[-0.01em] text-grey-200">
@@ -69,7 +70,6 @@ const CookiePageFooter = () => {
       <Image
         src="/images/footer-image-small.webp"
         alt="Footer decorative image"
-        layout="responsive"
         width={1440}
         height={48}
         className="h-full max-h-12 w-full object-cover md:hidden"
@@ -79,7 +79,6 @@ const CookiePageFooter = () => {
       <Image
         src="/images/footer-image-large.webp"
         alt="Footer decorative image"
-        layout="responsive"
         width={320}
         height={48}
         className="hidden h-full max-h-12 w-full object-cover md:flex"

@@ -16,7 +16,7 @@ const CookiePageSection = () => {
     <section className="pb-10 pt-[100px] md:pb-24 md:pt-44">
       <div className="container_fluid">
         <header>
-          <h1 className="font-britti-sans text-5xl leading-none tracking-tighter text-foreground md:text-[104px]">
+          <h1 className="font-britti-sans text-5xl font-normal leading-none tracking-tighter text-foreground md:text-[104px]">
             {title}
           </h1>
         </header>
@@ -26,7 +26,7 @@ const CookiePageSection = () => {
             <h2 className="text-3xl font-normal leading-tight md:text-[56px]">
               Cookies Policy
             </h2>
-            <p className="text-muted text-sm">
+            <p className="text-sm">
               Our Cookies Policy was last updated on {updatedDate}
             </p>
             <p className="whitespace-pre-line">{intro}</p>
@@ -70,7 +70,7 @@ const CookiePageSection = () => {
                 <h4 className="text-lg font-medium md:text-xl">
                   {cookie.title}
                 </h4>
-                <ul className="mt-2 space-y-1 pl-5">
+                <ul className="mt-2">
                   <li>Type: {cookie.type}</li>
                   <li>Administered by: {cookie.administeredBy}</li>
                   <li>Purpose: {cookie.purpose}</li>
@@ -83,7 +83,7 @@ const CookiePageSection = () => {
             <h3 className="text-2xl font-normal md:text-[40px]">
               Your Choices Regarding Cookies
             </h3>
-            <p className="mt-4 whitespace-pre-line">{yourChoices}</p>
+            <p className="mt-4 break-words">{yourChoices}</p>
           </section>
 
           <section>

@@ -36,7 +36,7 @@
     @apply m-0 box-border p-0;
   }
   html {
-    @apply scroll-smooth;
+    @apply !scroll-smooth;
   }
   body {
     @apply relative bg-background font-britti-sans font-light text-foreground;
