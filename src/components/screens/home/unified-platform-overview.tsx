@@ -1,4 +1,5 @@
 import PrimaryButton from "@/components/ui/primary-button";
+import Image from "next/image";
 
 const UnifiedPlatformOverview = () => {
   return (
@@ -32,6 +33,33 @@ const UnifiedPlatformOverview = () => {
                 </div>
               </div>
               <PrimaryButton title="Talk to an Expert" />
+            </div>
+
+            <div className="mt-14 grid gap-[120px] md:grid-cols-3">
+              <div className="mt-[140px] h-fit bg-orange-300 p-10"></div>
+              <div className="h-fit bg-orange-300 p-10"></div>
+              <div className="mt-[80px] h-fit bg-orange-300 p-10"></div>
+            </div>
+
+            <div>
+              <div className="relative hidden w-full md:block md:h-[320px] xl:h-[580px]">
+                <Image
+                  src="/images/unified-bg-bottom.png"
+                  alt="unified-bg-bottom"
+                  fill
+                  className="xl:object-cover"
+                  priority
+                />
+              </div>
+              <div className="relative h-[280px] w-full md:hidden [@media(min-width:375px)]:h-[300px]">
+                <Image
+                  src="/images/unified-bg-bottom-sm.png"
+                  alt="unified-bg-bottom"
+                  fill
+                  className=""
+                  priority
+                />
+              </div>
             </div>
           </div>
         </div>
