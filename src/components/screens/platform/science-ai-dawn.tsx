@@ -5,9 +5,9 @@ const ScienceAiDawn = () => {
   return (
     <section>
       <div className="container_fluid">
-        <div className="h-[800px] w-full bg-[url('/images/platform/line-bg-one.svg')] bg-cover bg-no-repeat lg:h-[500px] xl:h-[483px]">
+        <div className="h-[800px] w-full bg-[url('/images/platform/line-bg-one.svg')] bg-cover bg-no-repeat lg:h-[550px] xl:h-[520px]">
           <div className="pt-10 lg:pt-[70px]">
-            <h4 className="font-britti-sans text-foreground max-w-[453px] text-[32px] leading-[30px] font-normal tracking-[-2%] lg:text-[40px] lg:leading-[38px]">
+            <h4 className="max-w-[453px] font-britti-sans text-[32px] font-normal leading-[30px] tracking-[-2%] text-foreground lg:text-[40px] lg:leading-[38px]">
               The dawn of AI in science requires a new approach
             </h4>
 
@@ -15,7 +15,7 @@ const ScienceAiDawn = () => {
               {scienceCardData.map((card, index) => (
                 <div
                   key={index}
-                  className="space-y-8 border border-[#E8E8E8] bg-[#FCFCFC] p-4 lg:space-y-12"
+                  className="flex flex-col justify-between space-y-8 border border-[#E8E8E8] bg-[#FCFCFC] p-4 lg:space-y-12"
                 >
                   <Image
                     src={card.icon}
@@ -26,10 +26,10 @@ const ScienceAiDawn = () => {
                     priority
                   />
                   <div className="space-y-2">
-                    <h4 className="font-britti-sans text-foreground text-[24px] leading-[22px] font-normal tracking-[-2%] lg:text-[40px] lg:leading-[38px]">
+                    <h4 className="font-britti-sans text-[24px] font-normal leading-[22px] tracking-[-2%] text-foreground lg:text-[40px] lg:leading-[38px]">
                       {card.title}
                     </h4>
-                    <p className="font-britti-sans text-foreground text-sm leading-[17px] font-normal md:text-base">
+                    <p className="font-britti-sans text-sm font-normal leading-[17px] text-foreground md:text-base">
                       {card.description}
                     </p>
                   </div>
