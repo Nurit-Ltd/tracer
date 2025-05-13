@@ -1,10 +1,11 @@
+import { cloudFeatures } from "@/data/cloudFeaturesData";
 import Image from "next/image";
 
 const DataPrivacyNotice = () => {
   return (
     <section className="bg-foreground">
       <div className="container_fluid">
-        <div className="py-[88px]">
+        <div className="py-4 md:py-[88px]">
           <div className="flex flex-col xl:flex-row xl:gap-12">
             <h3
               className="hidden whitespace-nowrap font-chakra-petch text-[112px] font-normal leading-[104px] text-background md:block"
@@ -16,7 +17,7 @@ const DataPrivacyNotice = () => {
               <div>
                 <div className="hidden md:block">
                   <h3
-                    className="mt-[-20px] font-chakra-petch text-[112px] font-normal leading-[104px] tracking-[-9%] text-background xl:mt-0"
+                    className="mt-[-20px] font-chakra-petch text-[112px] font-normal leading-[104px] text-background xl:mt-0"
                     style={{ letterSpacing: "-0.09em" }}
                   >
                     never leaves
@@ -28,53 +29,48 @@ const DataPrivacyNotice = () => {
                     your systems
                   </h3>
                 </div>
-                <p className="mt-4 max-w-[453px] font-britti-sans text-xl font-normal leading-[22px] tracking-[2%] text-background">
+                <div className="md:hidden">
+                  <h3
+                    className="font-chakra-petch text-[40px] font-normal leading-[40px] text-background"
+                    style={{ letterSpacing: "-0.09em" }}
+                  >
+                    Your data never leaves your systems
+                  </h3>
+                </div>
+                <p className="mt-4 max-w-[453px] font-britti-sans text-base font-normal leading-[16px] text-background md:text-xl md:leading-[22px] md:tracking-[2%]">
                   We don’t want to just pass your security checks: Tracer is
                   built with security-by-design
                 </p>
 
-                <div className="mt-12 grid grid-cols-1 gap-4 md:grid-cols-2">
-                  <div className="space-y-8 border border-[#404040] p-4">
-                    <div className="flex items-center justify-end">
-                      <Image
-                        src="/images/cloud.svg"
-                        alt="cloud-img"
-                        width={48}
-                        height={48}
-                        className="object-contain md:h-[72px] md:w-[72px]"
-                        priority
-                      />
+                <div className="mt-8 grid grid-cols-1 gap-4 md:mt-12 md:grid-cols-2">
+                  {cloudFeatures.map((feature) => (
+                    <div
+                      key={feature.id}
+                      className="space-y-8 border border-[#404040] p-4"
+                    >
+                      <div className="flex items-center md:justify-end">
+                        <Image
+                          src={feature.icon}
+                          alt={`${feature.title.toLowerCase()}-img`}
+                          width={48}
+                          height={48}
+                          className="object-contain md:h-[72px] md:w-[72px]"
+                          priority
+                        />
+                      </div>
+                      <div className="space-y-2">
+                        <h5
+                          className="font-britti-sans text-xl font-normal leading-[20px] text-background md:text-[32px] md:leading-[30px]"
+                          style={{ letterSpacing: "-0.01em" }}
+                        >
+                          {feature.title}
+                        </h5>
+                        <p className="font-britti-sans text-sm font-normal leading-[17px] text-background md:text-base">
+                          {feature.description}
+                        </p>
+                      </div>
                     </div>
-                    <div className="space-y-2">
-                      <h5 className="font-britti-sans text-[32px] font-normal leading-[30px] tracking-[-1%] text-background">
-                        Bring your Own Cloud
-                      </h5>
-                      <p className="font-britti-sans text-base font-normal leading-[17px] text-background">
-                        Totally run on your own cloud systems with minimal
-                        overhead
-                      </p>
-                    </div>
-                  </div>
-                  <div className="space-y-8 border border-[#404040] p-4">
-                    <div className="flex items-center justify-end">
-                      <Image
-                        src="/images/lock-closed.svg"
-                        alt="cloud-img"
-                        width={48}
-                        height={48}
-                        className="object-contain md:h-[72px] md:w-[72px]"
-                        priority
-                      />
-                    </div>
-                    <div className="space-y-2">
-                      <h5 className="font-britti-sans text-[32px] font-normal leading-[30px] tracking-[-1%] text-background">
-                        Secure Data
-                      </h5>
-                      <p className="font-britti-sans text-base font-normal leading-[17px] text-background">
-                        No data or calculations ever leave your systems
-                      </p>
-                    </div>
-                  </div>
+                  ))}
                 </div>
               </div>
             </div>
