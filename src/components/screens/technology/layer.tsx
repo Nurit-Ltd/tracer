@@ -55,7 +55,7 @@ const Layer: React.FC<LayerProps> = ({ layersData }) => {
           </div>
 
           {/* Layer details */}
-          <div className="flex flex-col gap-[160px] lg:gap-15 xl:gap-65 2xl:gap-70">
+          <div className="flex flex-col gap-[160px] lg:gap-[70px] xl:gap-[240px] ">
             {data.map((layer) => (
               <div key={layer.id}>
                 <p className="font-chakra-petch mb-3 text-sm uppercase sm:text-base">

@@ -71,7 +71,7 @@ const HeroTechnology: React.FC<HeroSectionProps> = ({
       </div>
 
       {/* Desktop Image */}
-      <div className="absolute right-[-5%] z-0 hidden aspect-[4/3] lg:top-[215px] lg:block lg:w-[60%] xl:right-0 xl:top-[170px] 2xl:-top-5">
+      <div className="absolute right-[-5%] min-[2560px]:top-[-15%] z-0 hidden aspect-[4/3] lg:top-[215px] lg:block lg:w-[60%] xl:right-0 xl:top-[170px] 2xl:-top-5">
         <div className="relative h-full w-full opacity-90">
           <Image
             src={imageSrc}
