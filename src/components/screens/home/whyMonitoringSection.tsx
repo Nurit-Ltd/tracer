@@ -120,13 +120,13 @@ const WhyMonitoringSection = () => {
               alt="Better information"
               width={453}
               height={382}
-              className="h-auto w-full md:w-2/5 lg:w-auto"
+              className="h-auto w-full md:w-2/5 lg:w-[453px]"
             />
             <div className="w-full max-w-[700px] flex-1">
               <span className="font-britti-sans text-2xl font-normal tracking-[-0.02em] text-foreground md:text-3xl lg:text-[40px]">
                 Science needs
               </span>
-              <h3 className="mt-3 font-britti-sans text-[40px] font-normal tracking-[-0.02em] text-foreground md:text-6xl md:tracking-[-0.04em] lg:text-6xl xl:text-8xl">
+              <h3 className="mt-1.5 font-britti-sans text-[40px] font-normal leading-[0.8em] tracking-[-0.04em] text-foreground md:text-6xl lg:text-6xl xl:text-8xl">
                 better information
               </h3>
               <div className="my-6 flex flex-col space-y-2 text-sm font-normal text-foreground md:w-full md:text-base lg:my-10 xl:w-3/5">

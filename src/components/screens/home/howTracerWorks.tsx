@@ -25,7 +25,7 @@ const HowTracerWorks = () => {
               width={589}
               height={493}
               priority={false}
-              className="w-auto md:h-auto md:w-2/4 lg:w-auto"
+              className="w-full md:h-auto lg:w-[589px]"
             />
             <div className="flex flex-col gap-4 lg:max-w-[533px]">
               <h4 className="font-britti-sans text-2xl font-normal leading-[0.9em] tracking-[-0.02em] text-foreground lg:text-4xl xl:text-5xl">
@@ -34,7 +34,7 @@ const HowTracerWorks = () => {
               <p className="font-britti-sans text-base font-normal leading-none tracking-[-0.02em] text-foreground lg:text-lg xl:text-xl">
                 Tracer uses eBPF-powered operating-system (OS) level extraction
                 technologies to reach actionable insights. What others canʼt
-                see, we extract, transform,  and explain
+                see, we extract, transform, and explain
               </p>
               <Link
                 href={"/technology"}
