@@ -5,7 +5,7 @@ import Image from "next/image";
 import { useState } from "react";
 
 const Faq = () => {
-  const [openIndex, setOpenIndex] = useState<number>(0);
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   const toggleIndex = (index: number) => {
     setOpenIndex(openIndex === index ? null : index);
