@@ -9,7 +9,7 @@ const UnifiedPlatformOverview = () => {
         <div className="pt-16">
           <div>
             {/* heading part */}
-            <div className="space-y-12 px-4">
+            <div className="space-y-6 px-4 md:space-y-12">
               <div className="space-y-6">
                 <span
                   className="font-chakra-petch text-sm font-normal uppercase leading-[19px] text-foreground md:text-base"
@@ -17,15 +17,15 @@ const UnifiedPlatformOverview = () => {
                 >
                   _A Unified Platform
                 </span>
-                <div className="space-y-4">
+                <div className="space-y-2 md:space-y-4">
                   <h3
-                    className="max-w-[658px] font-britti-sans text-[56px] font-normal leading-[48px] text-foreground"
+                    className="max-w-[658px] font-britti-sans text-[32px] font-normal leading-[30px] text-foreground md:text-[56px] md:leading-[48px]"
                     style={{ letterSpacing: "-0.02em" }}
                   >
                     Observability for AI-driven Scientific Discovery
                   </h3>
                   <h6
-                    className="max-w-[500px] font-britti-sans text-xl font-normal leading-[22px] text-foreground"
+                    className="max-w-[500px] font-britti-sans text-base font-normal leading-4 text-foreground md:text-xl md:leading-[22px]"
                     style={{ letterSpacing: "-0.02em" }}
                   >
                     The nfrastructure that unifies science and engineering teams
@@ -33,12 +33,14 @@ const UnifiedPlatformOverview = () => {
                   </h6>
                 </div>
               </div>
-              <PrimaryButton title="Talk to an Expert" />
+              <div className="hidden sm:block">
+                <PrimaryButton title="Talk to an Expert" />
+              </div>
             </div>
 
             <UnifiedPlatformCard />
 
-            <div>
+            <div className="relative">
               <div className="relative z-10 hidden w-full md:block md:h-[320px] xl:h-[580px]">
                 <Image
                   src="/images/unified-bg-bottom.png"
@@ -56,6 +58,9 @@ const UnifiedPlatformOverview = () => {
                   className=""
                   priority
                 />
+              </div>
+              <div className="absolute bottom-0 left-0 right-0 p-4 sm:hidden">
+                <PrimaryButton title="Talk to an Expert" />
               </div>
             </div>
           </div>

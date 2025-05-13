@@ -18,12 +18,12 @@ const UnifiedPlatformCard = () => {
           </span>
           <div className="space-y-2">
             <p
-              className="font-britti-sans text-base font-normal leading-4 text-foreground md:text-2xl md:leading-[24px]"
+              className="max-w-[550px] font-britti-sans text-base font-normal leading-4 text-foreground md:text-2xl md:leading-[24px] xl:max-w-max"
               style={{ letterSpacing: "-0.01em" }}
             >
               {item.title}
             </p>
-            <p className="font-britti-sans text-sm font-normal leading-[17px] text-foreground md:text-base">
+            <p className="max-w-[550px] font-britti-sans text-sm font-normal leading-[17px] text-foreground md:text-base xl:max-w-max">
               {item.description}
             </p>
           </div>
