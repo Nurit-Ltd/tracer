@@ -122,6 +122,52 @@ const Datastays = () => {
         </div>
 
 
+
+        {/* Responsive layout for xs to lg */}
+<div className="xl:hidden mt-12 space-y-6">
+  {datastaysData.cards.map((card, index) => (
+    <div
+      key={index}
+      className="flex items-start border-t border-[#E8E8E8] pt-6"
+    >
+      <Image
+        src={card.icon}
+        alt={card.title}
+        width={40}
+        height={40}
+        className="min-w-[40px] h-[40px]"
+      />
+      <div className="ml-4">
+        <h3 className="font-['Britti_Sans'] text-[20px] font-normal leading-[26px] text-[#202020]">
+          {card.title}
+        </h3>
+        <p className="mt-1 font-['Britti_Sans'] text-[15px] leading-[22px] text-[#202020]">
+          {card.description}
+        </p>
+      </div>
+    </div>
+  ))}
+
+  {/* Logo section */}
+  <div className="mt-10 flex flex-wrap gap-4">
+    {datastaysData.logos.map((logo, index) => (
+      <div
+        key={index}
+        className="border border-[#E8E8E8] p-3 flex items-center justify-center"
+        style={{ width: logo.width + 32 }}
+      >
+        <Image
+          src={logo.icon}
+          alt={logo.alt}
+          width={logo.width}
+          height={logo.height}
+        />
+      </div>
+    ))}
+  </div>
+</div>
+
+
         
       </div>
     </section>
