@@ -5,18 +5,18 @@ const DataPrivacyNotice = () => {
     <section className="bg-foreground">
       <div className="container_fluid">
         <div className="py-[88px]">
-          <div className="flex gap-12">
+          <div className="flex flex-col xl:flex-row xl:gap-12">
             <h3
-              className="whitespace-nowrap font-chakra-petch text-[112px] font-normal leading-[104px] text-background"
+              className="hidden whitespace-nowrap font-chakra-petch text-[112px] font-normal leading-[104px] text-background md:block"
               style={{ letterSpacing: "-0.09em" }}
             >
               Your data
             </h3>
             <div>
               <div>
-                <div>
+                <div className="hidden md:block">
                   <h3
-                    className="font-chakra-petch text-[112px] font-normal leading-[104px] tracking-[-9%] text-background"
+                    className="mt-[-20px] font-chakra-petch text-[112px] font-normal leading-[104px] tracking-[-9%] text-background xl:mt-0"
                     style={{ letterSpacing: "-0.09em" }}
                   >
                     never leaves
@@ -33,7 +33,7 @@ const DataPrivacyNotice = () => {
                   built with security-by-design
                 </p>
 
-                <div className="mt-12 grid grid-cols-2 gap-4">
+                <div className="mt-12 grid grid-cols-1 gap-4 md:grid-cols-2">
                   <div className="space-y-8 border border-[#404040] p-4">
                     <div className="flex items-center justify-end">
                       <Image
@@ -58,7 +58,7 @@ const DataPrivacyNotice = () => {
                   <div className="space-y-8 border border-[#404040] p-4">
                     <div className="flex items-center justify-end">
                       <Image
-                        src="/images/cloud.svg"
+                        src="/images/lock-closed.svg"
                         alt="cloud-img"
                         width={48}
                         height={48}
