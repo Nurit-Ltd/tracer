@@ -6,7 +6,7 @@ const UnifiedPlatformOverview = () => {
   return (
     <section>
       <div className="mx-auto max-w-[1440px]">
-        <div className="pt-16">
+        <div className="pt-[88px] md:pt-16">
           <div>
             {/* heading part */}
             <div className="space-y-6 px-4 md:space-y-12">
