@@ -1,38 +1,52 @@
 "use client";
 
+import { heroTechnologyData } from "@/data/heroTechnologyData";
+import Image from "next/image";
 import React from "react";
 
+export interface HeroTechnologyData {
+  heading: string;
+  description: string;
+  imageSrc: string;
+  imageAlt: string;
+  mobImageSrc: string;
+  backgroundImage: string;
+}
+
 interface HeroSectionProps {
+  data?: HeroTechnologyData; // Make optional
   className?: string;
-  heading?: string;
-  description?: string;
-  imageSrc?: string;
-  imageAlt?: string;
-  backgroundColor?: string;
-  mobImageSrc?: string;
 }
 
 const HeroTechnology: React.FC<HeroSectionProps> = ({
+  data = heroTechnologyData, // fallback default here
   className = "",
-  heading = `Extraordinary HPC Performance for Extraordinary Science`,
-  description = `Understanding highly parallelised workloads running on distributed supercomputers is very difficult. Tracer combines cutting-edge technological advances with the deep understanding of scientific industries to go from a black box to insights.`,
-  imageSrc = "/images/technology/img_traverfoto280420255.svg",
-  imageAlt = "Tracer Aircraft Visualization",
-  backgroundColor = "bg-white",
-  mobImageSrc = "/images/technology/mobplane.svg",
 }) => {
+  const {
+    heading,
+    description,
+    imageSrc,
+    imageAlt,
+    backgroundImage,
+    mobImageSrc,
+  } = data;
+
   return (
     <section
-      className={`relative overflow-hidden pb-12 pt-[150px] md:pt-[275px] lg:pt-[150px] ${backgroundColor} ${className}`}
+      className={`relative overflow-hidden pb-12 pt-[150px] md:pt-[275px] lg:pt-[150px] ${className}`}
+      style={{
+        backgroundImage: `url(${backgroundImage})`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
     >
       <div className="container relative z-10 mx-auto px-4 sm:px-6 lg:px-8">
         <div className="w-full xl:max-w-6xl">
-          {/* Heading now before design */}
           <h1 className="mb-10 max-w-full pt-[55px] font-britti-sans text-[48px] font-normal leading-[1.05] text-black sm:pt-[40px] sm:text-[56px] md:text-[72px] lg:pt-0 lg:text-[69px] xl:text-[85px]">
             {heading}
           </h1>
 
-          {/* Description and black boxes */}
+          {/* Desktop text box and blocks */}
           <div className="relative hidden lg:block">
             <div className="absolute left-0 top-[-90px] z-0 h-[415px] bg-[#202020] lg:w-[325px] xl:w-[393px]" />
             <div className="absolute left-0 top-[-170px] z-0 h-[82px] bg-[#202020] lg:w-[255px] xl:w-[309px]" />
@@ -43,7 +57,7 @@ const HeroTechnology: React.FC<HeroSectionProps> = ({
             </div>
           </div>
 
-          {/* Mobile description */}
+          {/* Mobile version */}
           <div className="relative block h-[175px] sm:h-[335px] lg:hidden">
             <div className="absolute left-[-16px] top-[15px] z-0 h-[415px] w-[635px] bg-[#202020] sm:left-[-150px] sm:top-[130px] sm:w-[830px] md:top-[75px] md:w-[1030px]" />
             <div className="absolute left-[-16px] top-[-30px] z-0 h-[50px] w-[310px] bg-[#202020] sm:left-[-150px] sm:top-[80px] sm:w-[600px] md:top-[25px] md:w-[685px]" />
@@ -56,21 +70,28 @@ const HeroTechnology: React.FC<HeroSectionProps> = ({
         </div>
       </div>
 
-      {/* Hero image (desktop) */}
-      <div className="absolute right-[-5%] z-0 hidden h-[835px] w-[100%] opacity-90 lg:top-[215px] lg:block lg:w-[60%] xl:right-0 xl:top-[170px] 2xl:-top-5">
-        <img
-          src={imageSrc}
-          alt={imageAlt}
-          className="h-auto w-full object-contain"
-        />
+      {/* Desktop Image */}
+      <div className="absolute right-[-5%] z-0 hidden aspect-[4/3] lg:top-[215px] lg:block lg:w-[60%] xl:right-0 xl:top-[170px] 2xl:-top-5">
+        <div className="relative h-full w-full opacity-90">
+          <Image
+            src={imageSrc}
+            alt={imageAlt}
+            fill
+            className="object-contain"
+            sizes="(min-width: 1024px) 60vw, 100vw"
+            priority
+          />
+        </div>
       </div>
 
-      {/* Mobile hero image */}
+      {/* Mobile Image */}
       <div className="absolute right-0 top-0 z-0 block w-full lg:hidden">
-        <img
-          className="h-auto w-full object-contain"
+        <Image
           src={mobImageSrc}
           alt={imageAlt}
+          width={1000}
+          height={600}
+          className="h-auto w-full object-contain"
         />
       </div>
     </section>
