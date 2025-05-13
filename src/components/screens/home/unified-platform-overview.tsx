@@ -1,5 +1,6 @@
 import PrimaryButton from "@/components/ui/primary-button";
 import Image from "next/image";
+import UnifiedPlatformCard from "./unified-platform-card";
 
 const UnifiedPlatformOverview = () => {
   return (
@@ -8,7 +9,7 @@ const UnifiedPlatformOverview = () => {
         <div className="pt-16">
           <div>
             {/* heading part */}
-            <div className="space-y-12">
+            <div className="space-y-12 px-4">
               <div className="space-y-6">
                 <span
                   className="font-chakra-petch text-sm font-normal uppercase leading-[19px] text-foreground md:text-base"
@@ -35,14 +36,10 @@ const UnifiedPlatformOverview = () => {
               <PrimaryButton title="Talk to an Expert" />
             </div>
 
-            <div className="mt-14 grid gap-[120px] md:grid-cols-3">
-              <div className="mt-[140px] h-fit bg-orange-300 p-10"></div>
-              <div className="h-fit bg-orange-300 p-10"></div>
-              <div className="mt-[80px] h-fit bg-orange-300 p-10"></div>
-            </div>
+            <UnifiedPlatformCard />
 
             <div>
-              <div className="relative hidden w-full md:block md:h-[320px] xl:h-[580px]">
+              <div className="relative z-10 hidden w-full md:block md:h-[320px] xl:h-[580px]">
                 <Image
                   src="/images/unified-bg-bottom.png"
                   alt="unified-bg-bottom"
