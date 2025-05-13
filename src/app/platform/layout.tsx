@@ -1,4 +1,5 @@
-import FooterPlatform from "@/components/layouts/footer-platform";
+import FooterSection from "@/components/layouts/footer";
+import NavbarSection from "@/components/layouts/navbar";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -14,9 +15,9 @@ export default function PlatformLayout({
 }) {
   return (
     <>
-      {/* <header>header for platform</header> */}
+      <NavbarSection />
       <section>{children}</section>
-      <FooterPlatform />
+      <FooterSection />
     </>
   );
 }

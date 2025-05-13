@@ -18,15 +18,15 @@ export const footerLinks: FooterSection[] = [
       { name: "Blog", href: "#" },
       { name: "Resources", href: "#" },
       { name: "Terms & Conditions", href: "#" },
-      { name: "Cookies Policy", href: "#" },
+      { name: "Cookies Policy", href: "/cookies" },
     ],
   },
   {
     title: "Product",
     links: [
-      { name: "Platform", href: "#" },
+      { name: "Platform", href: "/platform" },
       { name: "Changelog", href: "#" },
-      { name: "Technology", href: "#" },
+      { name: "Technology", href: "/technology" },
       { name: "Performance", href: "#" },
       { name: "Intelligence", href: "#" },
       { name: "Debug", href: "#" },

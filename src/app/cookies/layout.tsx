@@ -1,5 +1,5 @@
-import CookiePageFooter from "@/components/layouts/footer.cookie";
-import CookiePageNav from "@/components/layouts/navbar.cookies";
+import FooterSection from "@/components/layouts/footer";
+import NavbarSection from "@/components/layouts/navbar";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -15,9 +15,14 @@ export default function CookiesLayout({
 }) {
   return (
     <>
-      <CookiePageNav />
+      <NavbarSection
+        className="bg-[#DEDEDE33] text-foreground"
+        btnColor="bg-grey-100 text-foreground"
+        logoBlack="true"
+        navItemColor="text-foreground hover:text-gray-400"
+      />
       <section>{children}</section>
-      <CookiePageFooter />
+      <FooterSection />
     </>
   );
 }

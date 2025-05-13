@@ -16,7 +16,12 @@ export default function TechnologyLayout({
   return (
     <>
       <header>
-        <NavbarSection />
+        <NavbarSection
+          className="bg-[#DEDEDE33] text-foreground"
+          btnColor="bg-grey-100 text-foreground"
+          logoBlack="true"
+          navItemColor="text-foreground hover:text-gray-400"
+        />
       </header>
       <section>{children}</section>
       <footer>
