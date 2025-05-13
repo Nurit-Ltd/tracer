@@ -4,7 +4,7 @@ import Image from "next/image";
 
 const InfrastructureReview = () => {
   return (
-    <section className="mt-10">
+    <section>
       <div className="mx-auto max-w-[1440px]">
         {infraData.map((item: InfraItem, index: number) => (
           <div
