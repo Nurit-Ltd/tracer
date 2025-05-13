@@ -1,3 +1,4 @@
+import DataPrivacyNotice from "@/components/screens/home/data-privacy-notice";
 import Faq from "@/components/screens/home/faq";
 import InfrastructureReview from "@/components/screens/home/infrastructure-review";
 import HeroPlatform from "@/components/screens/platform/hero-platform";
@@ -23,6 +24,7 @@ const PlatformPage = () => {
 
       <InfrastructureReview />
       <Faq />
+      <DataPrivacyNotice />
     </>
   );
 };
