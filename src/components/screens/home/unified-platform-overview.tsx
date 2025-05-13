@@ -41,12 +41,12 @@ const UnifiedPlatformOverview = () => {
             <UnifiedPlatformCard />
 
             <div className="relative">
-              <div className="relative z-10 hidden w-full md:block md:h-[320px] xl:h-[580px]">
+              <div className="relative z-10 hidden w-full md:block md:h-[320px] xl:h-[450px]">
                 <Image
                   src="/images/unified-bg-bottom.png"
                   alt="unified-bg-bottom"
                   fill
-                  className="xl:object-cover"
+                  className="xl:object-center"
                   priority
                 />
               </div>
