@@ -13,11 +13,21 @@ import Image from "next/image";
 import Link from "next/link";
 import Sidebar from "./sidebar";
 
-const NavbarSection = ({ className }: { className?: string }) => {
+const NavbarSection = ({
+  className,
+  btnColor,
+  logoBlack,
+  navItemColor,
+}: {
+  className?: string;
+  btnColor?: string;
+  logoBlack?: string;
+  navItemColor?: string;
+}) => {
   return (
     <header
       className={cn(
-        "container_fluid fixed inset-x-4 top-4 z-[999] bg-background/10 py-2 text-background backdrop-blur-md transition-all duration-300 ease-in-out hover:text-gray-300",
+        "container_fluid fixed inset-x-4 top-4 z-[999] bg-background/10 py-2 text-background backdrop-blur-md transition-all duration-300 ease-in-out",
         className,
       )}
     >
@@ -28,6 +38,7 @@ const NavbarSection = ({ className }: { className?: string }) => {
             alt="logo"
             width={123}
             height={28.49}
+            className={cn(logoBlack ? "invert" : "")}
           />
         </Link>
 
@@ -35,7 +46,13 @@ const NavbarSection = ({ className }: { className?: string }) => {
           <ul className="flex items-center gap-6 xl:gap-8">
             {navItems.map((item) => (
               <li key={item.name}>
-                <Link className="nav_link" href={item.link}>
+                <Link
+                  className={cn(
+                    "nav_link text-background transition-all duration-300 ease-in-out hover:text-gray-300",
+                    navItemColor,
+                  )}
+                  href={item.link}
+                >
                   {item.name}
                 </Link>
               </li>
@@ -43,7 +60,10 @@ const NavbarSection = ({ className }: { className?: string }) => {
             <Link
               role="button"
               href="#"
-              className="bg-background px-8 py-3 text-foreground transition-all duration-300 ease-in-out hover:bg-gray-300"
+              className={cn(
+                "bg-background px-8 py-3 text-foreground transition-all duration-300 ease-in-out hover:bg-gray-300",
+                btnColor,
+              )}
             >
               Get a Demo
             </Link>
