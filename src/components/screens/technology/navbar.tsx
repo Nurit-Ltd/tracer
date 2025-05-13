@@ -1,8 +1,8 @@
-/* eslint-disable @next/next/no-img-element */
 "use client";
 
-import { Button } from "@/components/ui/button";
 import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import Image from "next/image";
 
 interface HeaderProps {
   className?: string;
@@ -17,16 +17,18 @@ const Navbar: React.FC<HeaderProps> = ({ className = "" }) => {
 
   return (
     <header
-      className={`container fixed left-0 right-0 top-[8px] z-50 mx-auto bg-[#dedede]/20 shadow-sm ${className}`}
+      className={`fixed top-[8px] right-0 left-0 z-50 container mx-auto bg-[#DEDEDE] shadow-sm ${className}`}
     >
       <div className="container mx-auto px-4 py-3 md:px-6">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center space-x-2">
-            <img
-              src="/images/technology/tracer_logo-black_on_transparent 2.svg"
+            <Image
+              src="/images/technology/technologypagelogo.svg"
               alt="Tracer Logo"
-              className="h-5"
+              width={100} 
+              height={24} 
+              className="h-5 cursor-pointer w-auto"
             />
           </div>
 
@@ -35,12 +37,12 @@ const Navbar: React.FC<HeaderProps> = ({ className = "" }) => {
             {navItems.map((item) => (
               <div
                 key={item}
-                className="cursor-pointer font-britti-sans text-sm font-normal text-[#202020] hover:text-gray-600"
+                className="font-britti-sans cursor-pointer text-sm font-normal text-[#202020] hover:text-gray-600"
               >
                 {item}
               </div>
             ))}
-            <Button className="rounded-none bg-[#E8E8E8] px-4 py-2 font-britti-sans text-sm font-normal text-gray-800 hover:bg-gray-300">
+            <Button className="font-britti-sans rounded-none bg-[#E8E8E8] px-4 py-2 text-sm font-normal text-gray-800 hover:bg-gray-300">
               Get a Demo
             </Button>
           </nav>
@@ -77,12 +79,12 @@ const Navbar: React.FC<HeaderProps> = ({ className = "" }) => {
               {navItems.map((item) => (
                 <div
                   key={item}
-                  className="cursor-pointer font-britti-sans text-sm font-normal text-[#202020] hover:text-gray-600"
+                  className="font-britti-sans cursor-pointer text-sm font-normal text-[#202020] hover:text-gray-600"
                 >
                   {item}
                 </div>
               ))}
-              <Button className="w-full bg-[#E8E8E8] font-britti-sans text-sm font-normal text-gray-800 hover:bg-gray-300">
+              <Button className="font-britti-sans w-full bg-[#E8E8E8] text-sm font-normal text-gray-800 hover:bg-gray-300">
                 Get a Demo
               </Button>
             </nav>

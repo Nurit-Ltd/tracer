@@ -1,4 +1,5 @@
-import NavbarSection from "@/components/screens/technology/navbar";
+import FooterSection from "@/components/layouts/footer";
+import NavbarSection from "@/components/layouts/navbar";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -18,7 +19,9 @@ export default function TechnologyLayout({
         <NavbarSection />
       </header>
       <section>{children}</section>
-      <footer>footer for technology</footer>
+      <footer>
+        <FooterSection />
+      </footer>
     </>
   );
 }
