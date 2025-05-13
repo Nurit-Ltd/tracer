@@ -1,3 +1,5 @@
+import Faq from "@/components/screens/home/faq";
+import InfrastructureReview from "@/components/screens/home/infrastructure-review";
 import HeroPlatform from "@/components/screens/platform/hero-platform";
 import IndustryInsightsMonitor from "@/components/screens/platform/industry-insights-monitor";
 import InfrastructureJourney from "@/components/screens/platform/infrastructure-journey";
@@ -18,6 +20,9 @@ const PlatformPage = () => {
       <OurImplementation />
       <IndustryInsightsMonitor />
       <PersonalizedDemo />
+
+      <InfrastructureReview />
+      <Faq />
     </>
   );
 };
