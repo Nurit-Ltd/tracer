@@ -2,9 +2,27 @@
 
 import Image from "next/image";
 import React from "react";
-import { layersData } from "@/components/data/layersData"; // adjust path if needed
+import { defaultLayersData } from "@/components/data/layersData"; // Make sure this is defined and exported
 
-const Layer: React.FC = () => {
+interface LayerItem {
+  id: string;
+  title: string;
+  description: string;
+  additionalInfo: string;
+}
+
+interface LayerProps {
+  layersData?: LayerItem[];
+}
+
+const Layer: React.FC<LayerProps> = ({ layersData }) => {
+  const data = layersData ?? defaultLayersData;
+
+  if (!data || !Array.isArray(data)) {
+    console.error("layersData is missing or invalid.");
+    return null; // or fallback UI
+  }
+
   return (
     <section className="bg-[#202020] py-16 text-white">
       <div className="mx-auto w-full max-w-[1320px] px-4 sm:px-6 lg:px-8">
@@ -37,8 +55,8 @@ const Layer: React.FC = () => {
           </div>
 
           {/* Layer details */}
-          <div className="flex flex-col gap-[160px] lg:gap-15 2xl:gap-70">
-            {layersData.map((layer) => (
+          <div className="flex flex-col gap-[160px] lg:gap-15 xl:gap-65 2xl:gap-70">
+            {data.map((layer) => (
               <div key={layer.id}>
                 <p className="font-chakra-petch mb-3 text-sm uppercase sm:text-base">
                   Layer {layer.id}

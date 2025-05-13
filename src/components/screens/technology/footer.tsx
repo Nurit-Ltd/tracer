@@ -83,7 +83,7 @@ const Footer = () => {
 
             {/* Back to Top */}
             <div
-              className="mt-6 absolute md:top-0 bottom-20 right-0 md:mt-0 md:ml-auto md:mr-[16px] cursor-pointer"
+              className="mt-6 absolute md:top-0 bottom-20 right-5 md:mt-0 md:ml-auto md:mr-[16px] cursor-pointer"
               onClick={scrollToTop}
             >
               <p className="flex items-center font-['Chakra_Petch'] text-[14px] leading-[19px] font-normal text-[#202020] uppercase">
@@ -116,7 +116,7 @@ const Footer = () => {
         alt="Footer down"
         width={1440}
         height={316}
-        className="absolute bottom-0 left-0 h-[43px] w-full"
+        className="absolute bottom-0 left-0 max-h-[43px] w-full"
       />
     </footer>
   );

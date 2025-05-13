@@ -17,17 +17,17 @@ const Personaldemo = () => {
         </h2>
 
         <Button
-          className="absolute cursor-pointer md:top-[20px] top-[110px] right-0 md:right-0 flex h-12 w-full  md:w-44 items-center justify-center rounded-md bg-[#e7e7e7]  "
+          className="absolute top-[110px] left-1/2 flex h-12 w-[95%] -translate-x-1/2 cursor-pointer items-center justify-center rounded-md bg-[#e7e7e7] md:top-[30px] md:right-6 md:left-auto md:w-44 md:translate-x-0"
           onClick={() => window.open("mailto:contact@tracer.cloud")}
         >
-          <span className="font-britti-sans  text-sm text-[#202020] sm:text-base">
+          <span className="font-britti-sans text-sm text-[#202020] sm:text-base">
             Talk to an Expert
           </span>
         </Button>
 
         {/* Background section */}
         <div className="absolute top-[179px] left-0 h-[316px] w-full overflow-hidden bg-[#202020]">
-          <div className="relative hidden md:block h-full w-full">
+          <div className="relative hidden h-full w-full md:block">
             <Image
               src="/images/technology/ready.svg"
               alt="Thermal visualization"
@@ -36,21 +36,25 @@ const Personaldemo = () => {
               className="absolute left-[55%] h-full w-full -translate-x-1/2 object-cover"
             />
 
-            
-
             {/* Noise overlays */}
             <Image
-            src="/images/technology/noise.svg"
-            alt="Noise overlay"
-            width={1440}
-            height={316}
-            className="absolute top-0 left-0 h-full w-full object-cover"
+              src="/images/technology/noise.svg"
+              alt="Noise overlay"
+              width={1440}
+              height={316}
+              className="absolute top-0 left-0 h-full w-full object-cover"
             />
 
             {/* White overlay */}
             <div className="absolute top-0 right-0 h-[54px] w-1/3 bg-[#fbfbfb]"></div>
           </div>
-          <Image src="/images/technology/readymob.svg" alt="Thermal visualization" width={667} height={397} className="absolute left-0 h-full w-full object-cover block md:hidden" />
+          <Image
+            src="/images/technology/readymob.svg"
+            alt="Thermal visualization"
+            width={667}
+            height={397}
+            className="absolute left-0 block h-full w-full object-cover md:hidden"
+          />
           <div className="absolute top-0 right-0 h-[54px] w-1/3 bg-[#fbfbfb]"></div>
         </div>
       </div>

@@ -1,6 +1,6 @@
 // data/layersData.ts
 
-export const layersData = [
+export const defaultLayersData = [
   {
     id: "001",
     title: "Extraction Layer",

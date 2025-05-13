@@ -4,32 +4,49 @@ import Image from "next/image";
 import React from "react";
 import { heroTechnologyData } from "@/components/data/heroTechnologyData";
 
+export interface HeroTechnologyData {
+  heading: string;
+  description: string;
+  imageSrc: string;
+  imageAlt: string;
+  mobImageSrc: string;
+  backgroundImage: string;
+}
+
 interface HeroSectionProps {
+  data?: HeroTechnologyData; // Make optional
   className?: string;
 }
 
-const HeroTechnology: React.FC<HeroSectionProps> = ({ className = "" }) => {
+const HeroTechnology: React.FC<HeroSectionProps> = ({
+  data = heroTechnologyData, // fallback default here
+  className = "",
+}) => {
   const {
     heading,
     description,
     imageSrc,
     imageAlt,
-    backgroundColor,
+    backgroundImage,
     mobImageSrc,
-  } = heroTechnologyData;
+  } = data;
 
   return (
     <section
-      className={`relative overflow-hidden pt-[150px] pb-12 md:pt-[275px] lg:pt-[150px] ${backgroundColor} ${className}`}
+      className={`relative overflow-hidden pt-[150px] pb-12 md:pt-[275px] lg:pt-[150px] ${className}`}
+      style={{
+        backgroundImage: `url(${backgroundImage})`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
     >
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="w-full xl:max-w-6xl">
-          {/* Heading now before design */}
           <h1 className="font-britti-sans mb-10 max-w-full pt-[55px] text-[48px] leading-[1.05] font-normal text-black sm:pt-[40px] sm:text-[56px] md:text-[72px] lg:pt-0 lg:text-[69px] xl:text-[85px]">
             {heading}
           </h1>
 
-          {/* Description and black boxes */}
+          {/* Desktop text box and blocks */}
           <div className="relative hidden lg:block">
             <div className="absolute top-[-90px] left-0 z-0 h-[415px] bg-[#202020] lg:w-[325px] xl:w-[393px]" />
             <div className="absolute top-[-170px] left-0 z-0 h-[82px] bg-[#202020] lg:w-[255px] xl:w-[309px]" />
@@ -40,7 +57,7 @@ const HeroTechnology: React.FC<HeroSectionProps> = ({ className = "" }) => {
             </div>
           </div>
 
-          {/* Mobile description */}
+          {/* Mobile version */}
           <div className="relative block h-[175px] sm:h-[335px] lg:hidden">
             <div className="absolute top-[15px] left-[-16px] z-0 h-[415px] w-[635px] bg-[#202020] sm:top-[130px] sm:left-[-150px] sm:w-[830px] md:top-[75px] md:w-[1030px]" />
             <div className="absolute top-[-30px] left-[-16px] z-0 h-[50px] w-[310px] bg-[#202020] sm:top-[80px] sm:left-[-150px] sm:w-[600px] md:top-[25px] md:w-[685px]" />
@@ -53,8 +70,8 @@ const HeroTechnology: React.FC<HeroSectionProps> = ({ className = "" }) => {
         </div>
       </div>
 
-      {/* Hero image (desktop) */}
-      <div className="absolute right-[-5%] z-0 hidden aspect-[4/3] lg:top-[215px] lg:block lg:w-[60%] xl:top-[170px] xl:right-0 2xl:-top-5">
+      {/* Desktop Image */}
+      <div className="absolute right-[-5%] 2xl:top-[150px] z-0 hidden aspect-[4/3] lg:top-[215px] lg:block lg:w-[60%] xl:top-[170px] xl:right-0 2xl:-top-5">
         <div className="relative h-full w-full opacity-90">
           <Image
             src={imageSrc}
@@ -67,13 +84,13 @@ const HeroTechnology: React.FC<HeroSectionProps> = ({ className = "" }) => {
         </div>
       </div>
 
-      {/* Mobile hero image */}
+      {/* Mobile Image */}
       <div className="absolute top-0 right-0 z-0 block w-full lg:hidden">
         <Image
           src={mobImageSrc}
           alt={imageAlt}
-          width={1000} // Replace with actual image width
-          height={600} // Replace with actual image height
+          width={1000}
+          height={600}
           className="h-auto w-full object-contain"
         />
       </div>
