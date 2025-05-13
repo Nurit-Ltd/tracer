@@ -25,6 +25,10 @@ const config = {
         "wh-bg-nav": "#dedede33",
         "bk-bg-nav": "#fcfcfc1a",
       },
+      backgroundImage: {
+        modernMonitoringBg:
+          "linear-gradient(90deg, #3A23ED -25.94%, #BF5198 51.69%, #FFA231 130.92%)",
+      },
       fontFamily: {
         "chakra-petch": ["Chakra Petch", "sans-serif"],
         "britti-sans": ["Britti Sans", "sans-serif"],
