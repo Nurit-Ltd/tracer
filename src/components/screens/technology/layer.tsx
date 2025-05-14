@@ -24,9 +24,9 @@ const Layer: React.FC<LayerProps> = ({ layersData }) => {
   }
 
   return (
-    <section className="bg-[#202020] py-16 text-white">
+    <section className="bg-foreground py-16 text-background">
       <div className="mx-auto w-full max-w-[1320px] px-4 sm:px-6 lg:px-8">
-        <p className="font-chakra-petch mb-10 text-sm uppercase sm:text-base">
+        <p className="mb-10 font-chakra-petch text-sm uppercase sm:text-base">
           _Four layers to make this happen
         </p>
 
@@ -55,22 +55,22 @@ const Layer: React.FC<LayerProps> = ({ layersData }) => {
           </div>
 
           {/* Layer details */}
-          <div className="flex flex-col gap-[160px] lg:gap-[70px] xl:gap-[240px] ">
+          <div className="flex flex-col gap-[160px] lg:gap-[70px] xl:gap-[240px]">
             {data.map((layer) => (
               <div key={layer.id}>
-                <p className="font-chakra-petch mb-3 text-sm uppercase sm:text-base">
+                <p className="mb-3 font-chakra-petch text-sm uppercase sm:text-base">
                   Layer {layer.id}
                 </p>
-                <h3 className="font-britti-sans mb-4 text-3xl font-normal sm:text-4xl lg:text-5xl">
+                <h3 className="mb-4 font-britti-sans text-3xl font-normal sm:text-4xl lg:text-5xl">
                   {layer.title}
                 </h3>
                 <p className="mb-6 max-w-xl text-[16px] font-normal sm:text-lg">
                   {layer.description}
                 </p>
-                <div className="relative max-w-lg border border-[#3f3f3f] p-4">
+                <div className="border-grey-300 relative max-w-lg border p-4">
                   <p className="text-sm sm:text-base">{layer.additionalInfo}</p>
-                  <div className="absolute right-0 -bottom-5 h-5 w-[70%] bg-white"></div>
-                  <div className="absolute -bottom-2 left-0 h-2 w-full bg-white"></div>
+                  <div className="absolute -bottom-5 right-0 h-5 w-[70%] bg-background"></div>
+                  <div className="absolute -bottom-2 left-0 h-2 w-full bg-background"></div>
                 </div>
               </div>
             ))}
