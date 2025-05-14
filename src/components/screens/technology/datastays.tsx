@@ -4,16 +4,27 @@ import React from "react";
 
 const Datastays = () => {
   return (
-    <section className="relative h-[1280px] overflow-hidden bg-[#FCFCFC] px-4 py-10 sm:h-[1115px] lg:h-[850px] 2xl:h-[900px]">
+    <section className="relative h-[1075px] overflow-hidden bg-[#FCFCFC] px-4 py-10 sm:h-[980px] lg:h-[850px] 2xl:h-[900px]">
       {/* Full-width #E8E8E8 bar */}
       <div className="hidden lg:block">
         <div className="absolute left-0 top-[300px] z-20 h-[1px] w-full bg-[#E8E8E8] 2xl:top-[340px]"></div>
-        <div className="x absolute left-0 top-[420px] z-20 h-[1px] w-full bg-[#E8E8E8] 2xl:top-[460px]"></div>
+        <div className=" absolute left-0 top-[420px] z-20 h-[1px] w-full bg-[#E8E8E8] 2xl:top-[460px]"></div>
         <div className="absolute left-0 top-[495px] z-20 block h-[1px] w-full bg-[#E8E8E8] lg:hidden"></div>
         <div className="absolute left-0 top-[580px] z-20 h-[1px] w-full bg-[#E8E8E8] 2xl:top-[620px]"></div>
         <div className="absolute left-0 top-[700px] z-20 h-[1px] w-full bg-[#E8E8E8] 2xl:top-[740px]"></div>
         <div className="absolute left-0 top-[820px] z-20 h-[1px] w-full bg-[#E8E8E8] 2xl:top-[860px]"></div>
       </div>
+      {/* <div className="lg:hidden block">
+        <div className="bg-[#E8E8E8] w-[105vw] h-[1px] absolute top-[290px] sm:top-[239px] left-0 -ml-4 z-20 "></div>
+        <div className="bg-[#E8E8E8] w-[105vw] h-[1px] absolute top-[440px] left-0 sm:top-[370px] -ml-4 z-20 "></div>
+        <div className="bg-[#E8E8E8] w-[105vw] h-[1px] absolute top-[465px] left-0 sm:top-[394px] -ml-4 z-20 "></div>
+        <div className="bg-[#E8E8E8] w-[105vw] h-[1px] absolute top-[625px] left-0 sm:top-[515px] -ml-4 z-20 "></div>
+        <div className="bg-[#E8E8E8] w-[105vw] h-[1px] absolute top-[702px] left-0 sm:top-[591px] -ml-4 z-20 "></div>
+        <div className="bg-[#E8E8E8] w-[105vw] h-[1px] absolute top-[727px] left-0 sm:top-[615px] -ml-4 z-20 "></div>
+        <div className="bg-[#E8E8E8] w-[105vw] h-[1px] absolute top-[856px] left-0 sm:top-[745px] -ml-4 z-20 "></div>
+        <div className="bg-[#E8E8E8] w-[105vw] h-[1px] absolute top-[881px] left-0 sm:top-[769px] -ml-4 z-20 "></div>
+        <div className="bg-[#E8E8E8] w-[105vw] h-[1px] absolute top-[1040px] left-0 sm:top-[909px] -ml-4 z-20 "></div>
+      </div> */}
 
       <div className="relative mx-auto w-full max-w-[1320px] px-4 sm:px-6 lg:px-8">
         {/* Decorative black boxes */}
@@ -138,102 +149,85 @@ const Datastays = () => {
           <div className="absolute top-[540px] h-[120px] w-[1px] bg-[#E8E8E8] lg:left-[80px] xl:left-[85px] 2xl:top-[580px]"></div>
         </div>
 
-        {/* Responsive layout for xs to lg */}
-        <div className="block space-y-10 py-10 lg:hidden">
-          {/* Feature Cards */}
-          <div className="space-y-10 ">
-            {/* Card 1 */}
-            <div className="border-y  border-l-[1px] border-r-[1px] border-[#E8E8E8] py-6">
-              <Image
-                width={30}
-                height={30}
-                src="/images/technology/foldericon.svg"
-                alt="Folder Icon"
-                className="mb-4 ml-3 h-auto w-8"
-              />
-              <h2 className="mb-2 ml-3 text-[20px] font-normal">
-                Data stays in your hands
-              </h2>
-              <p className="ml-3 text-[14px] font-normal leading-[20px]">
-                Unlike SaaS-based solutions, Tracer never exports data
-              </p>
-            </div>
-
-            {/* Card 2 */}
-            <div className="border-y border-l-[1px] border-r-[1px] border-[#E8E8E8] py-6">
-              <Image
-                src="/images/technology/designed.svg"
-                alt="Chip Icon"
-                width={30}
-                height={30}
-                className="mb-4 ml-3 h-auto w-8"
-              />
-              <h2 className="mb-2 ml-3 text-[20px] font-normal">
-                Designed for regulated industries
-              </h2>
-              <p className="ml-3 text-[14px] font-normal leading-[20px]">
-                Engineered with US DoD, HIPAA, GxP, and GDPR-compliant
-                technologies from the ground up
-              </p>
-              {/* Logos */}
-              <div className="ml-3 mt-4 flex items-center gap-5">
-                <Image
-                  width={82}
-                  height={42}
-                  src="/images/technology/hippa.svg"
-                  alt="HIPAA"
-                  className="h-auto w-[82px]"
-                />
-                <Image
-                  width={48}
-                  height={48}
-                  src="/images/technology/gdpr.svg"
-                  alt="GDPR"
-                  className="h-auto w-[48px]"
-                />
-                <Image
-                  width={48}
-                  height={48}
-                  src="/images/technology/dod.webp"
-                  alt="DoD"
-                  className="h-auto w-[48px]"
-                />
-              </div>
-            </div>
-
-            {/* Card 3 */}
-            <div className="border-y border-l-[1px] border-r-[1px] border-[#E8E8E8] py-6">
-              <Image
-                width={30}
-                height={30}
-                src="/images/technology/opensource.svg"
-                alt="Open Source Icon"
-                className="mb-4 ml-3 h-auto w-8"
-              />
-              <h2 className="mb-2 ml-3 text-[20px] font-normal">Open Source</h2>
-              <p className="ml-3 text-[14px] font-normal leading-[20px]">
-                Transparency and extensibility at every layer
-              </p>
-            </div>
-
-            {/* Card 4 */}
-            <div className="border-y border-l-[1px] border-r-[1px] border-[#E8E8E8] py-6">
-              <Image
-                width={30}
-                height={30}
-                src="/images/technology/engineered.svg"
-                alt="Lock Icon"
-                className="mb-4 ml-3 h-auto w-8"
-              />
-              <h2 className="mb-2 ml-3 text-[20px] font-normal">
-                Engineered in Rust
-              </h2>
-              <p className="ml-3 text-[14px] font-normal leading-[20px]">
-                The safest, most performant systems language ever built
-              </p>
-            </div>
+        {/* Responsive layout for xs to md */}
+        <div className="block space-y-6 py-8   lg:hidden">
+      {/* Feature Card List */}
+      {[
+        {
+          icon: "/images/technology/foldericon.svg",
+          title: "Data stays in your hands",
+          description: "Unlike SaaS-based solutions, Tracer never exports data",
+        },
+        {
+          icon: "/images/technology/designed.svg",
+          title: "Designed for regulated industries",
+          description:
+            "Engineered with US DoD, HIPAA, GxP, and GDPR-compliant technologies from the ground up",
+          logos: [
+            {
+              src: "/images/technology/hippa.svg",
+              alt: "HIPAA",
+              width: 82,
+              height: 42,
+            },
+            {
+              src: "/images/technology/gdpr.svg",
+              alt: "GDPR",
+              width: 48,
+              height: 48,
+            },
+            {
+              src: "/images/technology/dod.webp",
+              alt: "DoD",
+              width: 48,
+              height: 48,
+            },
+          ],
+        },
+        {
+          icon: "/images/technology/opensource.svg",
+          title: "Open Source",
+          description: "Transparency and extensibility at every layer",
+        },
+        {
+          icon: "/images/technology/engineered.svg",
+          title: "Engineered in Rust",
+          description: "The safest, most performant systems language ever built",
+        },
+      ].map((card, index) => (
+        <div
+          key={index}
+          className=" border border-[#E8E8E8]  p-4 "
+        >
+          <div className="mb-3">
+            <Image
+              src={card.icon}
+              alt={`${card.title} Icon`}
+              width={30}
+              height={30}
+              className="w-8 h-auto"
+            />
           </div>
+          <h2 className="text-[18px] font-britti-sans font-normal mb-2">{card.title}</h2>
+          <p className="text-sm text-gray-700 font-normal font-britti-sans leading-[20px]">{card.description}</p>
+
+          {card.logos && (
+            <div className="mt-4 flex gap-4 items-center">
+              {card.logos.map((logo, i) => (
+                <Image
+                  key={i}
+                  src={logo.src}
+                  alt={logo.alt}
+                  width={logo.width}
+                  height={logo.height}
+                  className="h-auto"
+                />
+              ))}
+            </div>
+          )}
         </div>
+      ))}
+    </div>
       </div>
     </section>
   );
