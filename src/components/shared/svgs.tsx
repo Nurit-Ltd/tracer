@@ -174,3 +174,28 @@ export const DualLeftArrowIcon = ({
     </svg>
   );
 };
+
+export const LinePath = () => {
+  return (
+    <svg
+      width={1440}
+      height={808}
+      viewBox="0 0 1440 808"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <g clipPath="url(#clip0_4004_796)">
+        <rect width={1440} height={900} />
+        <path d="M151.25 -0.5V915" stroke="#404040" />
+        <path d="M1291.25 -0.5V915" stroke="#404040" />
+        <path d="M911.25 -0.5V915" stroke="#404040" />
+        <path d="M531.25 -0.5V915" stroke="#404040" />
+      </g>
+      <defs>
+        <clipPath id="clip0_4004_796">
+          <rect width={1440} height={808} fill="white" />
+        </clipPath>
+      </defs>
+    </svg>
+  );
+};

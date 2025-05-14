@@ -1,3 +1,4 @@
+import { LinePath } from "@/components/shared/svgs";
 import Image from "next/image";
 
 const HeroSection = () => {
@@ -30,10 +31,7 @@ const HeroSection = () => {
           />
         </div>
         <div className="absolute left-0 top-0 z-0 flex h-full w-full justify-around">
-          <div className="h-full w-[1px] bg-[#404040]" />
-          <div className="h-full w-[1px] bg-[#404040]" />
-          <div className="h-full w-[1px] bg-[#404040]" />
-          <div className="h-full w-[1px] bg-[#404040]" />
+          <LinePath />
         </div>
       </div>
     </section>
