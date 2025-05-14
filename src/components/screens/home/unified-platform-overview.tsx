@@ -1,6 +1,7 @@
 import PrimaryButton from "@/components/ui/primary-button";
 import Image from "next/image";
 import UnifiedPlatformCard from "./unified-platform-card";
+import UnifiedPlatformCardLg from "./unified-platform-card-lg";
 
 const UnifiedPlatformOverview = () => {
   return (
@@ -38,26 +39,25 @@ const UnifiedPlatformOverview = () => {
               </div>
             </div>
 
-            <UnifiedPlatformCard />
-
             <div className="relative">
-              <div className="relative z-10 hidden w-full md:block md:h-[320px] xl:h-[450px]">
-                <Image
-                  src="/images/unified-bg-bottom.png"
-                  alt="unified-bg-bottom"
-                  fill
-                  className="xl:object-center"
-                  priority
-                />
+              <div className="hidden lg:block">
+                <UnifiedPlatformCardLg />
               </div>
-              <div className="relative h-[280px] w-full md:hidden [@media(min-width:375px)]:h-[300px]">
-                <Image
-                  src="/images/unified-bg-bottom-sm.png"
-                  alt="unified-bg-bottom"
-                  fill
-                  className=""
-                  priority
-                />
+
+              <div>
+                <div className="lg:hidden">
+                  <UnifiedPlatformCard />
+                </div>
+
+                <div className="relative h-[280px] w-full lg:hidden [@media(min-width:375px)]:h-[300px]">
+                  <Image
+                    src="/images/unified-bg-bottom-sm.png"
+                    alt="unified-bg-bottom"
+                    fill
+                    className=""
+                    priority
+                  />
+                </div>
               </div>
               <div className="absolute bottom-0 left-0 right-0 p-4 sm:hidden">
                 <PrimaryButton title="Talk to an Expert" />
