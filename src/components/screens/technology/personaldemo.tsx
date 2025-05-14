@@ -6,27 +6,27 @@ import React from "react";
 
 const Personaldemo = () => {
   return (
-    <section className="relative h-[495px] w-full bg-[#fbfbfb]">
-      <div className="relative mx-auto w-full max-w-[1320px] px-4 sm:px-6 lg:px-8">
-        <p className="mt-[61px] font-['Chakra_Petch'] text-sm leading-[21px] font-normal text-[#202020] uppercase sm:text-base">
+    <section className="relative h-[495px] w-full bg-background">
+      <div className="container_fluid relative">
+        <p className="mt-[61px] font-['Chakra_Petch'] text-sm font-normal uppercase leading-[21px] text-foreground sm:text-base">
           get a personalized demo
         </p>
 
-        <h2 className="font-britti-sans mt-3 max-w-2xl text-3xl leading-tight font-normal text-[#202020] sm:text-4xl lg:text-5xl">
+        <h2 className="mt-3 font-britti-sans text-[32px] font-normal leading-[0.85em] text-foreground sm:text-4xl lg:text-[56px]">
           Ready to see Tracer in action?
         </h2>
 
         <Button
-          className="absolute top-[110px] left-1/2 flex h-12 w-[95%] -translate-x-1/2 cursor-pointer items-center justify-center rounded-md bg-[#e7e7e7] md:top-[30px] md:right-6 md:left-auto md:w-44 md:translate-x-0"
+          className="absolute left-1/2 top-[110px] flex h-12 w-[95%] -translate-x-1/2 cursor-pointer items-center justify-center rounded-md bg-grey-100 md:left-auto md:right-6 md:top-[30px] md:w-44 md:translate-x-0"
           onClick={() => window.open("mailto:contact@tracer.cloud")}
         >
-          <span className="font-britti-sans text-sm text-[#202020] sm:text-base">
+          <span className="font-britti-sans text-sm text-foreground sm:text-base">
             Talk to an Expert
           </span>
         </Button>
 
         {/* Background section */}
-        <div className="absolute top-[179px] left-0 h-[316px] w-full overflow-hidden bg-[#202020]">
+        <div className="absolute left-0 top-[179px] h-[316px] w-full overflow-hidden bg-foreground">
           <div className="relative hidden h-full w-full md:block">
             <Image
               src="/images/technology/ready.webp"
@@ -42,11 +42,11 @@ const Personaldemo = () => {
               alt="Noise overlay"
               width={1440}
               height={316}
-              className="absolute top-0 left-0 h-full w-full object-cover"
+              className="absolute left-0 top-0 h-full w-full object-cover"
             />
 
             {/* White overlay */}
-            <div className="absolute top-0 right-0 h-[54px] w-1/3 bg-[#fbfbfb]"></div>
+            <div className="absolute right-0 top-0 h-[54px] w-1/3 bg-background"></div>
           </div>
           <Image
             src="/images/technology/readymob.webp"
@@ -55,7 +55,6 @@ const Personaldemo = () => {
             height={397}
             className="absolute left-0 block h-full w-full object-cover md:hidden"
           />
-          <div className="absolute top-0 right-0 h-[54px] w-1/3 bg-[#fbfbfb]"></div>
         </div>
       </div>
     </section>
