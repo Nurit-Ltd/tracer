@@ -61,7 +61,7 @@ const HeroTechnology: React.FC<HeroSectionProps> = ({
           <div className="relative block h-[175px] sm:h-[335px] lg:hidden">
             <div className="absolute left-[-16px] top-[15px] z-0 h-[415px] w-[635px] bg-[#202020] sm:left-[-150px] sm:top-[130px] sm:w-[830px] md:top-[75px] md:w-[1030px]" />
             <div className="absolute left-[-16px] top-[-30px] z-0 h-[50px] w-[310px] bg-[#202020] sm:left-[-150px] sm:top-[80px] sm:w-[600px] md:top-[25px] md:w-[685px]" />
-            <div className="relative top-[55px] mx-auto mt-6 h-[128px] w-[288px] border border-gray-200 bg-white p-[8px] shadow-md sm:top-[190px] sm:w-[320px] md:top-[155px] md:w-[352px] lg:hidden">
+            <div className="relative top-[55px] sm:pt-[35px] sm:text-center mx-auto mt-6 h-[128px] w-[288px] border border-gray-200 bg-white p-[8px] shadow-md sm:top-[190px] sm:w-[320px] md:top-[155px] md:w-[352px] lg:hidden">
               <p className="max-w-[272px] text-[16px] text-[#202020] sm:max-w-[304px] sm:text-[16px] sm:leading-[18px] md:max-w-[336px] md:text-[16px] md:leading-[19px]">
                 {description}
               </p>
