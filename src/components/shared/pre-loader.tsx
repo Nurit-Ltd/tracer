@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
 import Image from "next/image";
+import { useEffect, useState } from "react";
 
 const PreLoaderProgress = () => {
   const [progress, setProgress] = useState(0);
@@ -29,7 +29,7 @@ const PreLoaderProgress = () => {
 
   return (
     <div className="fixed inset-0 z-50 flex h-screen items-center justify-center bg-white bg-[url(/images/not-found-page/bg-lines.svg)] bg-contain bg-center bg-repeat-y text-gray-900">
-      <div className="font-chakra-petch text-sm font-normal tracking-[-0.01em] uppercase md:text-base">
+      <div className="font-chakra-petch text-sm font-normal uppercase tracking-[-0.01em] md:text-base">
         [{progress}%]
       </div>
 

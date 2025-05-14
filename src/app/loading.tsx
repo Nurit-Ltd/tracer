@@ -1,0 +1,41 @@
+"use client";
+
+import Image from "next/image";
+import { useEffect, useState } from "react";
+
+const LoadingScreen = () => {
+  const [progress, setProgress] = useState(0);
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setProgress((prevProgress) => {
+        if (prevProgress < 100) {
+          return prevProgress + 1;
+        }
+        clearInterval(interval);
+        return prevProgress;
+      });
+    }, 25);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  return (
+    <div className="fixed inset-0 z-50 flex h-screen items-center justify-center bg-white bg-[url(/images/not-found-page/bg-lines.svg)] bg-contain bg-center bg-repeat-y text-gray-900">
+      <div className="font-chakra-petch text-sm font-normal uppercase tracking-[-0.01em] md:text-base">
+        [{progress}%]
+      </div>
+
+      <div className="mt-6 flex flex-col items-center">
+        <Image
+          src="/images/tracer-logo.svg"
+          alt="Tracer Logo"
+          width={123}
+          height={29}
+          className="absolute bottom-4 left-1/2 -translate-x-1/2"
+        />
+      </div>
+    </div>
+  );
+};
+
+export default LoadingScreen;
