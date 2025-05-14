@@ -1,4 +1,5 @@
 import { unifiedPlatformData } from "@/data/unifiedPlatformData";
+import Image from "next/image";
 
 const UnifiedPlatformCard = () => {
   return (
@@ -27,6 +28,17 @@ const UnifiedPlatformCard = () => {
               {item.description}
             </p>
           </div>
+
+          {item.imageSrc && (
+            <div className={`${item.imagePosition} z-30`}>
+              <Image
+                src={item.imageSrc}
+                alt={item.id}
+                width={item.imageWidth || 300}
+                height={item.imageHeight || 100}
+              />
+            </div>
+          )}
         </div>
       ))}
     </div>
