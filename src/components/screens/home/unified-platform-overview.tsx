@@ -44,11 +44,8 @@ const UnifiedPlatformOverview = () => {
                 <UnifiedPlatformCardLg />
               </div>
 
-              <div>
-                <div className="lg:hidden">
-                  <UnifiedPlatformCard />
-                </div>
-
+              <div className="lg:hidden">
+                <UnifiedPlatformCard />
                 <div className="relative h-[280px] w-full lg:hidden [@media(min-width:375px)]:h-[300px]">
                   <Image
                     src="/images/unified-bg-bottom-sm.png"
@@ -59,6 +56,7 @@ const UnifiedPlatformOverview = () => {
                   />
                 </div>
               </div>
+
               <div className="absolute bottom-0 left-0 right-0 p-4 sm:hidden">
                 <PrimaryButton title="Talk to an Expert" />
               </div>
