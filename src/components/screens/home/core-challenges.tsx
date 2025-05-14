@@ -1,67 +1,52 @@
+import { challenges, CoreChallenge } from "@/data/core-challenges";
+import { cn } from "@/lib/utils";
 import Image from "next/image";
 
-// Define the type for our challenge data
-interface CoreChallenge {
-  id: string;
-  number: string;
-  title: string;
-  description: string;
-  imageUrl: string;
-}
-
-// Sample challenge data
-const challenges: CoreChallenge[] = [
-  {
-    id: "challenge-1",
-    number: "01",
-    title: "Information lost between teams",
-    description:
-      "Metadata and crucial context get lost during handovers—leading to confusion, rework, and slower collaboration",
-    imageUrl: "/images/core-challenge.png",
-  },
-  {
-    id: "challenge-2",
-    number: "02",
-    title: "Siloed knowledge and expertise",
-    description:
-      "Critical insights remain trapped in individual teams, making it difficult to leverage collective knowledge effectively",
-    imageUrl: "/images/core-challenge.png",
-  },
-  {
-    id: "challenge-3",
-    number: "03",
-    title: "Inefficient resource allocation",
-    description:
-      "Without clear visibility into team capacity and workload, organizations struggle to optimize resource distribution",
-    imageUrl: "/images/core-challenge.png",
-  },
-  {
-    id: "challenge-4",
-    number: "04",
-    title: "Delayed decision making",
-    description:
-      "Lack of real-time insights and fragmented communication channels slow down critical business decisions",
-    imageUrl: "/images/core-challenge.png",
-  },
-];
-
 // Challenge Card Component
-const ChallengeCard = ({ challenge }: { challenge: CoreChallenge }) => {
+const ChallengeCard = ({
+  challenge,
+  index,
+}: {
+  challenge: CoreChallenge;
+  index: number;
+}) => {
   return (
     <div className="md:flex">
       <div className="traking-[-9px] border border-b-0 border-[#404040] font-chakra-petch text-[40px] md:w-44 md:border-0 md:text-center md:text-[112px]">
         <span className="inline-block w-20 border-r border-[#404040] p-2 text-center md:hidden">
           {challenge.number}
         </span>
-        <span className="hidden md:inline">{challenge.number}</span>
+        <span
+          className={cn(
+            "hidden md:inline-block",
+            index === 1 && "mt-20",
+            index === 3 && "mt-20",
+          )}
+        >
+          {challenge.number}
+        </span>
       </div>
-      <div className="flex-1 border-x border-b border-t lg:border-t-0 border-[#404040] lg:border-b-0">
+      <div
+        className={cn(
+          "flex-1 border-x border-b border-t border-[#404040] lg:border-b-0",
+          index === 0 && "lg:border-t-0",
+          index === 1 && "lg:border-t-0",
+          index === 3 && "lg:border-t-0",
+        )}
+      >
+        {index === 1 && (
+          <div className="hidden h-20 w-full border-b border-[#404040] lg:block"></div>
+        )}{" "}
+        {index === 3 && (
+          <div className="hidden h-20 w-full border-b border-[#404040] lg:block"></div>
+        )}
         <div className="m-4 border border-[#404040]">
           <Image
             width={477}
             height={259}
             src={challenge.imageUrl}
             alt={challenge.title}
+            className="w-full"
           />
         </div>
         <div className="space-y-2 border-t border-[#404040] px-4 pb-16 pt-4">
@@ -84,8 +69,12 @@ const CoreChallengeSection = () => {
       </h2>
       <div className="relative mx-auto max-w-[1440px] border-[#404040] px-4 lg:border-y lg:border-l 1440:px-0">
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2 lg:gap-0">
-          {challenges.map((challenge) => (
-            <ChallengeCard key={challenge.id} challenge={challenge} />
+          {challenges.map((challenge, index) => (
+            <ChallengeCard
+              key={challenge.id}
+              challenge={challenge}
+              index={index}
+            />
           ))}
         </div>
       </div>
