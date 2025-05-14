@@ -46,7 +46,7 @@ export const datastaysData = {
       className: "top-[461px] left-[807px]",
     },
     {
-      icon: "/images/technology/dod.svg",
+      icon: "/images/technology/dod.webp",
       alt: "DoD logo",
       width: 48,
       height: 48,

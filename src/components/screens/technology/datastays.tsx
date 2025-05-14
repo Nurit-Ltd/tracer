@@ -112,7 +112,7 @@ const Datastays = () => {
           </div>
           <div className="absolute top-[580px] flex items-center gap-4 lg:left-[809px] xl:left-[1004px] 2xl:top-[620px]">
             <Image
-              src="/images/technology/dod.svg"
+              src="/images/technology/dod.webp"
               width={48}
               height={48}
               alt="DoD Icon"
@@ -141,9 +141,9 @@ const Datastays = () => {
         {/* Responsive layout for xs to lg */}
         <div className="block space-y-10 py-10 lg:hidden">
           {/* Feature Cards */}
-          <div className="space-y-10">
+          <div className="space-y-10 ">
             {/* Card 1 */}
-            <div className="border-y border-l-[1px] border-r-[1px] border-[#E8E8E8] py-6">
+            <div className="border-y  border-l-[1px] border-r-[1px] border-[#E8E8E8] py-6">
               <Image
                 width={30}
                 height={30}
@@ -194,7 +194,7 @@ const Datastays = () => {
                 <Image
                   width={48}
                   height={48}
-                  src="/images/technology/dod.svg"
+                  src="/images/technology/dod.webp"
                   alt="DoD"
                   className="h-auto w-[48px]"
                 />

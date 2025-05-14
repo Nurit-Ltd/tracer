@@ -29,7 +29,7 @@ const Personaldemo = () => {
         <div className="absolute top-[179px] left-0 h-[316px] w-full overflow-hidden bg-[#202020]">
           <div className="relative hidden h-full w-full md:block">
             <Image
-              src="/images/technology/ready.svg"
+              src="/images/technology/ready.webp"
               alt="Thermal visualization"
               width={1440}
               height={316}
@@ -38,7 +38,7 @@ const Personaldemo = () => {
 
             {/* Noise overlays */}
             <Image
-              src="/images/technology/noise.svg"
+              src="/images/technology/noise.webp"
               alt="Noise overlay"
               width={1440}
               height={316}
@@ -49,7 +49,7 @@ const Personaldemo = () => {
             <div className="absolute top-0 right-0 h-[54px] w-1/3 bg-[#fbfbfb]"></div>
           </div>
           <Image
-            src="/images/technology/readymob.svg"
+            src="/images/technology/readymob.webp"
             alt="Thermal visualization"
             width={667}
             height={397}
