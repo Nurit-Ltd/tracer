@@ -2,6 +2,7 @@ import FooterSection from "@/components/layouts/footer";
 import NavbarSection from "@/components/layouts/navbar";
 import AboutTracer from "@/components/screens/home/aboutTracer";
 import DataPrivacyNotice from "@/components/screens/home/data-privacy-notice";
+import DigitalDiscoverySection from "@/components/screens/home/digitalDiscoverySection";
 import Faq from "@/components/screens/home/faq";
 import HeroSection from "@/components/screens/home/hero";
 import HowTracerWorks from "@/components/screens/home/howTracerWorks";
@@ -16,6 +17,7 @@ const HomePage = () => {
     <>
       <NavbarSection />
       <HeroSection />
+      <DigitalDiscoverySection />
 
       <WhyMonitoringSection />
       <ModernMonitoringPlatform />
