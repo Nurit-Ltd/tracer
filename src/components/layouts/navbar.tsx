@@ -1,3 +1,4 @@
+"use client";
 import {
   Sheet,
   SheetContent,
@@ -11,6 +12,7 @@ import { cn } from "@/lib/utils";
 import { MenuIcon } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import Sidebar from "./sidebar";
 
 const NavbarSection = ({
@@ -24,11 +26,24 @@ const NavbarSection = ({
   logoBlack?: string;
   navItemColor?: string;
 }) => {
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 50);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
   return (
     <header
       className={cn(
         "container_fluid fixed inset-x-4 top-4 z-[999] bg-background/10 py-2 text-background backdrop-blur-md transition-all duration-300 ease-in-out",
         className,
+        isScrolled ? "bg-foreground/40" : "",
       )}
     >
       <div className="flex items-center justify-between">
@@ -38,7 +53,7 @@ const NavbarSection = ({
             alt="logo"
             width={123}
             height={28.49}
-            className={cn(logoBlack ? "invert" : "")}
+            className={cn(logoBlack ? !isScrolled && "invert" : "")}
           />
         </Link>
 
@@ -50,6 +65,7 @@ const NavbarSection = ({
                   className={cn(
                     "nav_link text-background transition-all duration-300 ease-in-out hover:text-gray-300",
                     navItemColor,
+                    isScrolled && "text-background",
                   )}
                   href={item.link}
                 >

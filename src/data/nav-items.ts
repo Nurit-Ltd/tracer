@@ -7,11 +7,11 @@ interface NavItem {
 export const navItems: NavItem[] = [
   {
     name: "Technology",
-    link: "/technology",
+    link: "/#",
   },
   {
     name: "Platform",
-    link: "/platform",
+    link: "/#",
   },
   {
     name: "About",
