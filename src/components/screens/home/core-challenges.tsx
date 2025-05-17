@@ -1,5 +1,7 @@
+"use client";
 import { challenges, CoreChallenge } from "@/data/core-challenges";
 import { cn } from "@/lib/utils";
+import { motion } from "framer-motion";
 import Image from "next/image";
 
 // Challenge Card Component
@@ -40,15 +42,28 @@ const ChallengeCard = ({
         {index === 3 && (
           <div className="hidden h-20 w-full border-b border-[#404040] lg:block"></div>
         )}
-        <div className="m-4 border border-[#404040]">
-          <Image
-            width={477}
-            height={259}
-            src={challenge.imageUrl}
-            alt={challenge.title}
-            className="w-full"
-          />
-        </div>
+        <motion.div
+          className="m-4 overflow-hidden border border-[#404040]"
+          initial={{ opacity: 0, height: 0 }}
+          whileInView={{ opacity: 1, height: "auto" }}
+          viewport={{ once: false, amount: 0.3 }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
+        >
+          <motion.div
+            initial={{ y: 50, opacity: 0 }}
+            whileInView={{ y: 0, opacity: 1 }}
+            viewport={{ once: false, amount: 0.3 }}
+            transition={{ duration: 0.5, delay: 0.2, ease: "easeOut" }}
+          >
+            <Image
+              width={477}
+              height={259}
+              src={challenge.imageUrl}
+              alt={challenge.title}
+              className="w-full"
+            />
+          </motion.div>
+        </motion.div>
         <div className="space-y-2 border-t border-[#404040] px-4 pb-16 pt-4">
           <h2 className="text-[clamp(1.25rem,5vw,2rem)] leading-none">
             {challenge.title}
