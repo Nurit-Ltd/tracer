@@ -43,7 +43,7 @@ const ChallengeCard = ({
           <div className="hidden h-20 w-full border-b border-[#404040] lg:block"></div>
         )}
         <motion.div
-          className="m-4 overflow-hidden border border-[#404040]"
+          className="m-4 overflow-hidden"
           initial={{ opacity: 0, height: 0 }}
           whileInView={{ opacity: 1, height: "auto" }}
           viewport={{ once: false, amount: 0.3 }}
