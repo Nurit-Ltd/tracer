@@ -12,12 +12,12 @@ import ModernMonitoringPlatform from "@/components/screens/home/modernMonitoring
 import PersonalizedDemoHome from "@/components/screens/home/personalized-demo-home";
 import UnifiedPlatformOverview from "@/components/screens/home/unified-platform-overview";
 import WhyMonitoringSection from "@/components/screens/home/whyMonitoringSection";
-import PreLoaderProgress from "@/components/shared/pre-loader";
+// import PreLoaderProgress from "@/components/shared/pre-loader";
 
 const HomePage = () => {
   return (
     <>
-      <PreLoaderProgress />
+      {/* <PreLoaderProgress /> */}
       <NavbarSection />
       <HeroSection />
       <DigitalDiscoverySection />
