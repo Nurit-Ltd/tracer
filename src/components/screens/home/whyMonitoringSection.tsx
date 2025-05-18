@@ -1,11 +1,14 @@
+"use client";
+
 import { DoubleArrowIcon, EyeIcon } from "@/components/shared/svgs";
 import Image from "next/image";
 import WhyMonitoringTitleLarger from "./whyMonitoringTitleLarger";
 import WhyMonitoringTitleMobile from "./whyMonitoringTitleMobile";
+import { motion } from "framer-motion";
 
 const WhyMonitoringSection = () => {
   return (
-    <section className="relative overflow-y-clip pb-4 md:pb-[86px]">
+    <section className="relative overflow-clip pb-4 md:pb-[86px]">
       <div className="border-y border-grey-100">
         <div className="container_fluid flex w-full items-center gap-14 bg-background py-3 md:gap-24 md:py-2.5">
           <Image
@@ -22,7 +25,7 @@ const WhyMonitoringSection = () => {
           </div>
         </div>
       </div>
-      <div className="container_fluid pt-10">
+      <div className="container_fluid overflow-x-clip pt-10">
         <h2 className="sr-only">Why Monitoring as the Solution</h2>
         <div className="relative font-britti-sans text-6xl font-normal leading-[0.8em] tracking-[-0.04em] text-foreground lg:text-8xl">
           {/* Title for larger screens */}
@@ -45,24 +48,44 @@ const WhyMonitoringSection = () => {
               </span>
               visibility, not no-code shortcuts.
             </div>
-            <Image
-              src={"/images/monitoring-solution.webp"}
-              alt="Monitoring solution"
-              width={1416}
-              height={520}
-              className="h-auto w-full md:w-1/2 md:max-w-[708px] xl:w-full"
-            />
+            <motion.div
+              initial={{ x: 184 }}
+              whileInView={{ x: 0 }}
+              transition={{ duration: 0.6, ease: "easeOut" }}
+              viewport={{ once: false, amount: 0.6 }}
+            >
+              <Image
+                src={"/images/monitoring-solution.webp"}
+                alt="Monitoring solution"
+                width={1416}
+                height={520}
+                className="h-auto w-full md:w-1/2 md:max-w-[708px] xl:w-full"
+              />
+            </motion.div>
           </div>
 
           <div className="flex flex-col-reverse gap-10 md:flex-row md:items-end md:justify-between lg:gap-20">
-            <Image
-              src={"/images/better-information-image.webp"}
-              alt="Better information"
-              width={453}
-              height={382}
-              className="h-auto w-full md:w-2/5 lg:w-[453px]"
-            />
-            <div className="w-full max-w-[700px] flex-1">
+            <motion.div
+              initial={{ x: -120 }}
+              whileInView={{ x: 0 }}
+              transition={{ duration: 0.6, ease: "easeOut" }}
+              viewport={{ once: false, amount: 0.6 }}
+            >
+              <Image
+                src={"/images/better-information-image.webp"}
+                alt="Better information"
+                width={453}
+                height={382}
+                className="h-auto w-full md:w-2/5 lg:w-[453px]"
+              />
+            </motion.div>
+            <motion.div
+              initial={{ y: 16 }}
+              whileInView={{ y: 0 }}
+              transition={{ duration: 0.6, ease: "easeOut" }}
+              viewport={{ once: false, amount: 0.6 }}
+              className="w-full max-w-[700px] flex-1"
+            >
               <span className="font-britti-sans text-2xl font-normal tracking-[-0.02em] text-foreground md:text-3xl lg:text-[40px]">
                 Science needs
               </span>
@@ -83,11 +106,17 @@ const WhyMonitoringSection = () => {
                 workflows, and fail to meet the security and data demands of
                 scientific environments.
               </p>
-            </div>
+            </motion.div>
           </div>
         </div>
       </div>
-      <span className="absolute -bottom-px left-0 hidden h-[62px] w-[33%] bg-foreground md:block"></span>
+      <motion.span
+        initial={{ y: 16 }}
+        whileInView={{ y: 0 }}
+        transition={{ duration: 0.6, ease: "easeOut" }}
+        viewport={{ once: false, amount: 0.6 }}
+        className="absolute -bottom-px left-0 hidden h-[62px] w-[33%] bg-foreground md:block"
+      ></motion.span>
     </section>
   );
 };

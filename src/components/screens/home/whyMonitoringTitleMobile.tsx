@@ -1,8 +1,16 @@
+"use client";
+
 import Image from "next/image";
+import { motion } from "framer-motion";
 
 const WhyMonitoringTitleMobile = () => {
   return (
-    <>
+    <motion.div
+      initial={{ y: 8 }}
+      whileInView={{ y: 0 }}
+      transition={{ duration: 0.6, ease: "easeOut" }}
+      viewport={{ once: false, amount: 0.6 }}
+    >
       <span className="text-[40px] font-normal leading-[0.8em] tracking-[-0.04em] md:hidden">
         Why Monitoring as the Solution?
       </span>
@@ -23,7 +31,7 @@ const WhyMonitoringTitleMobile = () => {
           <span className="absolute inset-0 left-0 top-0 bg-background/10 backdrop-blur-[2px]"></span>
         </span>
       </div>
-    </>
+    </motion.div>
   );
 };
 export default WhyMonitoringTitleMobile;
