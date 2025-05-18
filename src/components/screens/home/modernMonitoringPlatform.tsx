@@ -110,21 +110,21 @@ const ModernMonitoringPlatform = () => {
               className="absolute flex justify-between gap-2"
             >
               <Image
-                src="/images/home/cell.svg"
+                src="/images/home/cell.png"
                 alt="Cell"
                 width={174}
                 height={116}
                 className="w-14 h-14 object-contain"
               />
               <Image
-                src="/images/home/car.svg"
+                src="/images/home/car.png"
                 alt="Car"
                 width={174}
                 height={116}
                 className="w-14 h-14 object-contain"
               />
               <Image
-                src="/images/home/rob.svg"
+                src="/images/home/rob.png"
                 alt="Robot"
                 width={174}
                 height={116}
