@@ -141,7 +141,9 @@ const InfrastructureReview = () => {
                 {infraData.map((_, index) => (
                   <div
                     key={index}
-                    ref={(el) => (triggerRefs.current[index] = el)}
+                    ref={(el) => {
+                      triggerRefs.current[index] = el;
+                    }}
                     data-index={index}
                     className="h-[80vh] w-full"
                   />
