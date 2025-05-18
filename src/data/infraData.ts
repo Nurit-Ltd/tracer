@@ -20,4 +20,18 @@ export const infraData: InfraItem[] = [
     description:
       "Assess pipeline failures and their root causes across your entire infrastructure. Understand where disruptions occur and how to solve them at scale",
   },
+  {
+    id: "003",
+    image: "/images/infare-ass.png",
+    title: "Failure Presention Assessment",
+    description:
+      "Assess pipeline failures and their root causes across your entire infrastructure. Understand where disruptions occur and how to solve them at scale",
+  },
+  {
+    id: "004",
+    image: "/images/failure-inf.png",
+    title: "Failure Presention Assessment",
+    description:
+      "Assess pipeline failures and their root causes across your entire infrastructure. Understand where disruptions occur and how to solve them at scale",
+  },
 ];
