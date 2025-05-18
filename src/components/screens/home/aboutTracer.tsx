@@ -1,6 +1,15 @@
+'use client';
+
+import { motion } from 'framer-motion';
+
 const AboutTracer = () => {
   return (
-    <section className="bg-foreground py-32 md:py-40">
+    <motion.section
+      initial={{ opacity: 0, y: 50 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 1 }}
+      className="bg-foreground py-32 md:py-40"
+    >
       <div className="container_fluid flex items-center justify-center">
         <p className="w-full max-w-[398px] text-center font-britti-sans text-sm font-normal text-background md:text-base">
           Tracer combines cutting-edge technological advances with the deep
@@ -13,7 +22,8 @@ const AboutTracer = () => {
           reality.
         </p>
       </div>
-    </section>
+    </motion.section>
   );
 };
+
 export default AboutTracer;
