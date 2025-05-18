@@ -1,8 +1,17 @@
+"use client";
+
 import Image from "next/image";
+import { motion } from "framer-motion";
 
 const WhyMonitoringTitleLarger = () => {
   return (
-    <div className="hidden md:block">
+    <motion.div
+      initial={{ y: 8 }}
+      whileInView={{ y: 0 }}
+      transition={{ duration: 0.6, ease: "easeOut" }}
+      viewport={{ once: false, amount: 0.6 }}
+      className="hidden md:block"
+    >
       <span>Why Monitoring</span>
       <span className="absolute left-[24%] top-[calc(100%+12px)]">
         as the Solution?
@@ -23,7 +32,7 @@ const WhyMonitoringTitleLarger = () => {
           </span>
         </div>
       </span>
-    </div>
+    </motion.div>
   );
 };
 export default WhyMonitoringTitleLarger;
