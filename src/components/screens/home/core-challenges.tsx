@@ -44,16 +44,16 @@ const ChallengeCard = ({
         )}
         <motion.div
           className="m-4 overflow-hidden"
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
+          initial={{ y: 50, opacity: 0 }}
+          whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: false, amount: 0.3 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
         >
           <motion.div
-            initial={{ y: 50, opacity: 0 }}
-            whileInView={{ y: 0, opacity: 1 }}
+            initial={{ height: "10px" }}
+            whileInView={{ height: "100%" }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
             viewport={{ once: false, amount: 0.3 }}
-            transition={{ duration: 0.5, delay: 0.2, ease: "easeOut" }}
           >
             <Image
               width={477}
