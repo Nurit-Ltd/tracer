@@ -199,3 +199,40 @@ export const LinePath = () => {
     </svg>
   );
 };
+
+export const SquareBracketLeft = ({
+  className,
+  ...props
+}: { className?: string } & React.SVGProps<SVGSVGElement>) => {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="11"
+      height="62"
+      fill="none"
+      viewBox="0 0 11 62"
+      className={cn("", className)}
+      {...props}
+    >
+      <path id="Vector 152" stroke="#FCFCFC" d="M11 .729H1v60h10"></path>
+    </svg>
+  );
+};
+export const SquareBracketRight = ({
+  className,
+  ...props
+}: { className?: string } & React.SVGProps<SVGSVGElement>) => {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="11"
+      height="62"
+      fill="none"
+      viewBox="0 0 11 62"
+      className={cn("", className)}
+      {...props}
+    >
+      <path id="Vector 151" stroke="#FCFCFC" d="M0 .729h10v60H0"></path>
+    </svg>
+  );
+};

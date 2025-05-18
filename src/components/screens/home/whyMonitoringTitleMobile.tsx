@@ -26,9 +26,16 @@ const WhyMonitoringTitleMobile = () => {
           />
           fix
         </span>
-        <span className="relative px-1">
+        <span className="relative w-fit px-1">
           what you can&apos;t see
           <span className="absolute inset-0 left-0 top-0 bg-background/10 backdrop-blur-[2px]"></span>
+          <motion.span
+            initial={{ opacity: 1 }}
+            whileInView={{ opacity: 0 }}
+            transition={{ duration: 0.6, ease: "easeOut" }}
+            viewport={{ once: false, amount: 0.6 }}
+            className="absolute inset-0 bg-foreground"
+          ></motion.span>
         </span>
       </div>
     </motion.div>

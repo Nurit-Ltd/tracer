@@ -1,163 +1,121 @@
-'use client';
-
-import Image from 'next/image';
-import { motion, useAnimation, useInView } from 'framer-motion';
-import { useEffect, useRef } from 'react';
+"use client";
+import { useEffect, useState } from "react";
+import Image from "next/image";
+import {
+  SquareBracketLeft,
+  SquareBracketRight,
+} from "@/components/shared/svgs";
 
 const ModernMonitoringPlatform = () => {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: false, margin: '0px 0px -20% 0px' });
+  const images = [
+    "/images/home/car.png",
+    "/images/home/cell.png",
+    "/images/home/rob.png",
+  ];
 
-  const leftBracketControls = useAnimation();
-  const rightBracketControls = useAnimation();
-  const blobControls = useAnimation();
-  const textControls = useAnimation();
+  const [animationState, setAnimationState] = useState("brackets"); // 'brackets', 'images', 'shrink', 'text', 'reset'
+  const [animationCycle, setAnimationCycle] = useState(0);
 
   useEffect(() => {
-  const sequence = async () => {
-    if (isInView) {
-      await Promise.all([
-        leftBracketControls.start({
-          opacity: [0, 1, 0, 1],
-          transition: { duration: 1.5 },
-        }),
-        rightBracketControls.start({
-          opacity: [0, 1, 0, 1],
-          transition: { duration: 1.5 },
-        }),
-      ]);
+    // Create animation sequence with smoother transitions
+    const bracketTimer = setTimeout(() => {
+      setAnimationState("images");
+    }, 1000);
 
-      await Promise.all([
-        leftBracketControls.start({ x: 330, transition: { duration: 0.2 } }),
-        rightBracketControls.start({ x: -330, transition: { duration: 0.2 } }),
-      ]);
+    const imageTimer = setTimeout(() => {
+      setAnimationState("shrink");
+    }, 2500);
 
-      await Promise.all([
-        leftBracketControls.start({ x: 215, transition: { duration: 0.6 } }),
-        rightBracketControls.start({ x: -215, transition: { duration: 0.6 } }),
-      ]);
+    const shrinkTimer = setTimeout(() => {
+      setAnimationState("text");
+    }, 3500);
 
-      await blobControls.start({
-        opacity: 1,
-        scale: [0.8, 1],
-        transition: { duration: 1 },
-      });
+    const textTimer = setTimeout(() => {
+      setAnimationState("reset");
+    }, 5000);
 
-      await blobControls.start({
-        opacity: 0,
-        transition: { duration: 1 },
-      });
+    const resetTimer = setTimeout(() => {
+      setAnimationState("brackets");
+      setAnimationCycle((prev) => prev + 1);
+    }, 5500);
 
-      await Promise.all([
-        leftBracketControls.start({ x: 330, transition: { duration: 1.5 } }),
-        rightBracketControls.start({ x: -330, transition: { duration: 1.5 } }),
-      ]);
-
-      await Promise.all([
-        leftBracketControls.start({ x: 10, transition: { duration: 1 } }),
-        rightBracketControls.start({ x: -10, transition: { duration: 1 } }),
-      ]);
-
-      await textControls.start({
-        opacity: 1,
-        y: 0,
-        transition: { duration: 1.5 },
-      });
-
-      
-      await new Promise((resolve) => setTimeout(resolve, 200));
-      await Promise.all([
-        textControls.start({ opacity: 0, transition: { duration: 0.5 } }),
-        leftBracketControls.start({ opacity: 0, transition: { duration: 0.5 } }),
-        rightBracketControls.start({ opacity: 0, transition: { duration: 0.5 } }),
-      ]);
-    } else {
-      leftBracketControls.set({ opacity: 0, x: 330 });
-      rightBracketControls.set({ opacity: 0, x: -330 });
-      blobControls.set({ opacity: 0, scale: 0.8 });
-      textControls.set({ opacity: 0, y: 10 });
-    }
-  };
-
-  sequence();
-}, [isInView]);
-
+    return () => {
+      clearTimeout(bracketTimer);
+      clearTimeout(imageTimer);
+      clearTimeout(shrinkTimer);
+      clearTimeout(textTimer);
+      clearTimeout(resetTimer);
+    };
+  }, [animationCycle]);
 
   return (
-    <section
-      ref={ref}
-      className="flex h-[358px] items-center justify-center bg-foreground md:h-[447px]"
-    >
-      <div className="container_fluid text-background">
-        <div className="flex items-center justify-center gap-3">
-          {/* Left Bracket */}
-          <motion.span initial={{ opacity: 0, x: 330 }} animate={leftBracketControls}>
-            <Image
-              src="/images/square-bracket-left.svg"
-              alt="Bracket Left"
-              width={10}
-              height={60}
-              className="h-auto w-6 object-fill sm:w-1.5"
-            />
-          </motion.span>
-
-          {/* Center Content */}
-          <div className="relative flex h-16 min-w-[300px] items-center justify-center">
-            {/* Images */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.8 }}
-              animate={blobControls}
-              className="absolute flex justify-between gap-2"
+    <section className="sm:py[206px] flex items-center justify-center bg-foreground py-[150px]">
+      <div className="container_fluid w-full text-background">
+        <div className="flex items-center justify-center font-sans text-2xl">
+          {/* Animation container with smoother transitions */}
+          <div className="flex items-center justify-center">
+            {/* Left bracket */}
+            <span
+              className={`pr-2 font-chakra-petch text-8xl font-extralight leading-none sm:text-3xl sm:font-normal ${animationState === "brackets" ? "animate-pulse duration-300" : ""}`}
             >
-              <Image
-                src="/images/home/cell.png"
-                alt="Cell"
-                width={174}
-                height={116}
-                className="w-14 h-14 object-contain"
-              />
-              <Image
-                src="/images/home/car.png"
-                alt="Car"
-                width={174}
-                height={116}
-                className="w-14 h-14 object-contain"
-              />
-              <Image
-                src="/images/home/rob.png"
-                alt="Robot"
-                width={174}
-                height={116}
-                className="w-14 h-14 object-contain"
-              />
-            </motion.div>
+              {/* [ */}
+              <SquareBracketLeft className="w-5 sm:w-1.5" />
+            </span>
 
-            {/* Text */}
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={textControls}
-              className="text-center whitespace-nowrap"
+            {/* Content container - uses width transitions instead of absolute positioning */}
+            <div
+              className={`flex items-center justify-center gap-0 overflow-hidden transition-all duration-500 ease-in-out ${
+                animationState === "brackets"
+                  ? "w-0"
+                  : animationState === "images"
+                    ? "w-full"
+                    : animationState === "shrink"
+                      ? "w-0"
+                      : animationState === "text"
+                        ? "w-full"
+                        : "w-0"
+              }`}
             >
-              <span className="text-base uppercase leading-none tracking-[-0.01em] md:text-xl">
-                meet the{' '}
-                <span className="bg-modernMonitoringBg bg-clip-text text-transparent">
-                  modern monitoring platform
-                </span>{' '}
-                for scientific enterprises
-              </span>
-            </motion.div>
+              {/* Images container with smooth fade transitions */}
+              <div
+                className={`flex overflow-hidden transition-all duration-500 ease-in-out ${animationState === "images" ? "w-full scale-100 gap-2 opacity-100" : "scale-85 w-0 gap-0 opacity-0"}`}
+              >
+                {images.map((src, index) => (
+                  <div key={index} className="h-20 w-20">
+                    <Image
+                      src={src}
+                      alt={`animated image ${index + 1}`}
+                      width={120}
+                      height={80}
+                      unoptimized
+                      className="h-full w-full object-contain"
+                    />
+                  </div>
+                ))}
+              </div>
+
+              {/* Text container with smooth fade transitions */}
+              <div
+                className={`flex items-center overflow-hidden text-center transition-all duration-500 ease-in-out ${animationState === "text" ? "w-full scale-100 opacity-100" : "w-0 scale-95 opacity-0"}`}
+              >
+                <span className="text-center font-chakra-petch text-sm uppercase leading-none tracking-[-0.01em] sm:whitespace-nowrap sm:text-base md:text-xl">
+                  meet the{" "}
+                  <span className="bg-modernMonitoringBg bg-clip-text text-transparent">
+                    modern monitoring platform
+                  </span>{" "}
+                  for scientific enterprises
+                </span>
+              </div>
+            </div>
+
+            {/* Right bracket */}
+            <span
+              className={`pl-2 font-chakra-petch text-8xl font-extralight leading-none sm:text-3xl sm:font-normal ${animationState === "brackets" ? "animate-pulse duration-300" : ""}`}
+            >
+              {/* ] */}
+              <SquareBracketRight className="w-5 sm:w-1.5" />
+            </span>
           </div>
-
-          {/* Right Bracket */}
-          <motion.span initial={{ opacity: 0, x: -330 }} animate={rightBracketControls}>
-            <Image
-              src="/images/square-bracket-right.svg"
-              alt="Bracket Right"
-              width={10}
-              height={60}
-              className="h-auto w-6 object-fill sm:w-1.5"
-            />
-          </motion.span>
         </div>
       </div>
     </section>

@@ -33,6 +33,26 @@ const config = {
         "chakra-petch": ["Chakra Petch", "sans-serif"],
         "britti-sans": ["Britti Sans", "sans-serif"],
       },
+      animation: {
+        blink: "blink 1s infinite",
+        fadeInOut: "fadeInOut 1.5s forwards",
+        fadeInText: "fadeInText 1s forwards",
+      },
+      keyframes: {
+        blink: {
+          "0%, 50%, 100%": { opacity: "0" },
+          "25%, 75%": { opacity: "1" },
+        },
+        fadeInOut: {
+          "0%": { opacity: "0" },
+          "50%": { opacity: "1" },
+          "100%": { opacity: "0" },
+        },
+        fadeInText: {
+          "0%": { opacity: "0" },
+          "100%": { opacity: "1" },
+        },
+      },
     },
   },
   plugins: [tailwindcssAnimate],
