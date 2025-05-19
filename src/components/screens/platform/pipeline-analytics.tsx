@@ -1,3 +1,6 @@
+"use client";
+import { motion } from "framer-motion";
+
 import Image from "next/image";
 import PipelineAnalyticsCard from "./pipeline-analytics-card";
 
@@ -6,13 +9,22 @@ const PipelineAnalytics = () => {
     <section className="border-t border-[#E8E8E8]">
       <div className="mx-auto max-w-[1440px]">
         <div className="px-4 pt-[56px] md:pt-[127px]">
-          <h2 className="font-britti-sans text-[40px] font-normal leading-[32px] tracking-[-4%] text-foreground lg:text-[96px] lg:leading-[80px]">
-            Gain full visibility into pipeline performance, cost, usage and
-            <br className="hidden md:block" />
-            turn insights into better decisions.
-          </h2>
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, ease: "easeOut" }}
+            viewport={{ once: false, amount: 0.6 }}
+          >
+            <h2 className="font-britti-sans text-[40px] font-normal leading-[32px] tracking-[-4%] text-foreground lg:text-[96px] lg:leading-[80px]">
+              Gain full visibility into pipeline performance, cost, usage and
+              <br className="hidden md:block" />
+              turn insights into better decisions.
+            </h2>
+          </motion.div>
 
-          <PipelineAnalyticsCard />
+          <div className="relative z-30 mt-8 md:mt-[-6px] lg:mt-[-10px] xl:mt-[-32px]">
+            <PipelineAnalyticsCard />
+          </div>
         </div>
         <div className="flex items-end justify-between">
           <Image
