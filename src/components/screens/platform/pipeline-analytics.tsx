@@ -34,9 +34,23 @@ const PipelineAnalytics = () => {
             height={550}
             className="h-[250px] w-[200px] sm:h-[400px] sm:w-[400px] lg:h-[550px] lg:w-[600px]"
           />
-          <div className="flex flex-col items-end">
-            <div className="h-[45px] w-[90px] bg-foreground sm:w-[112px] md:w-[290px] lg:h-[54px] xl:w-[458px]"></div>
-            <div className="h-[55px] w-[110px] bg-foreground sm:w-[133px] md:w-[330px] lg:h-[103px] xl:w-[529px]"></div>
+          <div className="flex w-full flex-col items-end">
+            <motion.div
+              className="h-[45px] bg-foreground lg:h-[54px]"
+              initial={{ width: "90%" }}
+              whileInView={{ width: "55%" }}
+              viewport={{ once: false, amount: 0.5 }}
+              transition={{ duration: 1.2, ease: "easeOut" }}
+              style={{ width: "90%" }}
+            ></motion.div>
+            <motion.div
+              className="h-[55px] bg-foreground lg:h-[103px]"
+              initial={{ width: "95%" }}
+              whileInView={{ width: "65%" }}
+              viewport={{ once: false, amount: 0.5 }}
+              transition={{ duration: 1.2, ease: "easeOut" }}
+              style={{ width: "95%" }}
+            ></motion.div>
           </div>
         </div>
       </div>
