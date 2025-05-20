@@ -46,3 +46,36 @@
 .container_fluid {
   @apply max-w-[1440px] px-4 1440:mx-auto;
 }
+@layer utilities {
+  @keyframes layerSlideUp {
+    0% {
+      opacity: 0;
+      transform: translateY(50px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes layerSlideDown {
+    0% {
+      opacity: 0;
+      transform: translateY(-50px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-layer-up {
+    animation: layerSlideUp 0.5s ease-out forwards;
+  }
+
+  .animate-layer-down {
+    animation: layerSlideDown 0.5s ease-out forwards;
+  }
+}
+
+

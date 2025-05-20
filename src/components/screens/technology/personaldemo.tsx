@@ -16,14 +16,14 @@ const Personaldemo = () => {
           Ready to see Tracer in action?
         </h2>
 
-        <Button
+        <a href="#"><Button
           className="absolute left-1/2 top-[110px] flex h-12 w-[95%] -translate-x-1/2 cursor-pointer items-center justify-center rounded-md bg-grey-100 md:left-auto md:right-6 md:top-[30px] md:w-44 md:translate-x-0"
-          onClick={() => window.open("mailto:contact@tracer.cloud")}
+         
         >
           <span className="font-britti-sans text-sm text-foreground sm:text-base">
             Talk to an Expert
           </span>
-        </Button>
+        </Button></a>
 
         {/* Background section */}
         <div className="absolute left-0 top-[179px] h-[316px] w-full overflow-hidden bg-foreground">

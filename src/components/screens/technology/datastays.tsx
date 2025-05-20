@@ -1,27 +1,50 @@
+"use client";
+
 import { datastaysData } from "@/data/datastaysData";
 import { DataStaysMobileData } from "@/data/dataStaysMobileData";
 import Image from "next/image";
-import React from "react";
+import React, { useRef } from "react";
+import { motion, useInView } from "framer-motion";
 
 const Datastays = () => {
+  const imageRef = useRef(null);
+  const isInView = useInView(imageRef, { once: false, margin: "-100px" });
+
   return (
     <section className="relative h-[1075px] overflow-hidden bg-background px-4 py-10 sm:h-[980px] lg:h-[850px] 2xl:h-[900px]">
       {/* Decorative black boxes */}
-      <div className="absolute -right-4 -top-10 z-0">
-        <div className="h-[60px] w-[154px] bg-foreground sm:h-[80px] sm:w-[211px] lg:h-[85px] lg:w-[375px] xl:w-[530px]" />
-        <div className="-mt-3 ml-7 h-[30px] w-[126px] bg-foreground sm:-mt-4 sm:ml-9 sm:h-[40px] sm:w-[175px] lg:ml-[72px] lg:h-[52px] lg:w-[303px] xl:w-[458px]" />
-      </div>
+      <motion.div
+        ref={imageRef}
+        initial={{ width: "50%" }}
+        animate={{ width: isInView ? "37%" : "50%" }}
+        transition={{ duration: 1, ease: "easeOut" }}
+        className="absolute -right-4 -top-10 z-0"
+      >
+        <div className="h-[60px] w-full bg-foreground sm:h-[80px]  lg:h-[85px] " />
+        <div className="-mt-3 ml-7 h-[30px] w-full bg-foreground sm:-mt-4 sm:ml-9 sm:h-[40px]  lg:ml-[72px] lg:h-[52px] " />
+      </motion.div>
 
       {/* Full-width #E8E8E8 bar */}
-      <div className="hidden lg:block">
-        <div className="absolute left-0 top-[300px] z-20 h-[1px] w-full bg-grey-100 2xl:top-[340px]"></div>
-        <div className="absolute left-0 top-[420px] z-20 h-[1px] w-full bg-grey-100 2xl:top-[460px]"></div>
-        <div className="absolute left-0 top-[495px] z-20 block h-[1px] w-full bg-grey-100 lg:hidden"></div>
-        <div className="absolute left-0 top-[580px] z-20 h-[1px] w-full bg-grey-100 2xl:top-[620px]"></div>
-        <div className="absolute left-0 top-[700px] z-20 h-[1px] w-full bg-grey-100 2xl:top-[740px]"></div>
-        <div className="absolute left-0 top-[820px] z-20 h-[1px] w-full bg-grey-100 2xl:top-[860px]"></div>
-      </div>
-
+      <motion.div
+  initial={{ opacity: 0, y: 20 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.8, ease: "easeOut" }}
+  viewport={{ once: true, amount: 0.3 }}
+  className="hidden lg:block"
+>
+  <div className="absolute left-0 top-[300px] z-20 h-[1px] w-full bg-grey-100 2xl:top-[340px]"></div>
+  <div className="absolute left-0 top-[420px] z-20 h-[1px] w-full bg-grey-100 2xl:top-[460px]"></div>
+  <div className="absolute left-0 top-[495px] z-20 block h-[1px] w-full bg-grey-100 lg:hidden"></div>
+  <div className="absolute left-0 top-[580px] z-20 h-[1px] w-full bg-grey-100 2xl:top-[620px]"></div>
+  <div className="absolute left-0 top-[700px] z-20 h-[1px] w-full bg-grey-100 2xl:top-[740px]"></div>
+  <div className="absolute left-0 top-[820px] z-20 h-[1px] w-full bg-grey-100 2xl:top-[860px]"></div>
+</motion.div>
+       <motion.div
+        initial={{ y: 0}}
+        whileInView={{ y: 5 }}
+        transition={{ duration: 0.6, ease: "easeOut" }}
+        viewport={{ once: false, amount: 0.6 }}
+      >
       <div className="container_fluid relative">
         {/* Heading */}
         <div className="relative z-10 pt-[85px] lg:pt-0">
@@ -140,6 +163,12 @@ const Datastays = () => {
         </div>
 
         {/* Responsive layout for xs to md */}
+        <motion.div
+        initial={{ y: 10 }}
+        whileInView={{ y: 0 }}
+        transition={{ duration: 0.6, ease: "easeOut" }}
+        viewport={{ once: false, amount: 0.6 }}
+      >
         <div className="my-8 block space-y-6 border-x border-grey-100 lg:hidden">
           {/* Feature Card List */}
           {DataStaysMobileData.map((card, index) => (
@@ -180,7 +209,9 @@ const Datastays = () => {
             </div>
           ))}
         </div>
+        </motion.div>
       </div>
+      </motion.div>
     </section>
   );
 };
