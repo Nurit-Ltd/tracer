@@ -1,8 +1,8 @@
 "use client";
 import { motion } from "framer-motion";
-
 import PrimaryButton from "@/components/ui/primary-button";
 import InfrastructureChart from "./infrastructure-chart";
+import InfrastructureChartSmallScreen from "./infrastructure-chart-small-screen";
 
 const InfrastructureJourney = () => {
   return (
@@ -30,7 +30,12 @@ const InfrastructureJourney = () => {
               <PrimaryButton title="See our Technology" />
             </div>
             <div>
-              <InfrastructureChart />
+              <div className="hidden md:block">
+                <InfrastructureChart />
+              </div>
+              <div className="md:hidden">
+                <InfrastructureChartSmallScreen />
+              </div>
             </div>
           </div>
         </div>
