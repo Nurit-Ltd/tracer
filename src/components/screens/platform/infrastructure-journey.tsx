@@ -1,4 +1,5 @@
 import PrimaryButton from "@/components/ui/primary-button";
+import InfrastructureChart from "./infrastructure-chart";
 
 const InfrastructureJourney = () => {
   return (
@@ -18,6 +19,9 @@ const InfrastructureJourney = () => {
                 </p>
               </div>
               <PrimaryButton title="See our Technology" />
+            </div>
+            <div>
+              <InfrastructureChart />
             </div>
           </div>
         </div>
