@@ -1,10 +1,12 @@
+"use client";
 import PrimaryButton from "@/components/ui/primary-button";
 import Image from "next/image";
 import InsightsCard from "./insights-card";
+import { motion } from "framer-motion";
 
 const PlatformInsightsForAll = () => {
   return (
-    <section className="bg-[#202020]">
+    <section className="bg-foreground">
       <div className="relative mx-auto max-w-[1440px] overflow-hidden">
         <div className="relative z-30 max-w-[685px] space-y-8 pl-4 pr-4 pt-[120px] md:space-y-10 lg:pl-6 xl:pt-[56px]">
           <div className="space-y-4 md:space-y-2">
@@ -23,7 +25,13 @@ const PlatformInsightsForAll = () => {
         </div>
         <InsightsCard />
 
-        <div className="absolute right-[-100px] top-[-60px] sm:right-[-130px] sm:top-[-120px] md:right-[-300px] lg:right-[-250px] xl:right-0">
+        <motion.div
+          initial={{ y: 87 }}
+          whileInView={{ y: 0 }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
+          viewport={{ once: false, amount: 0.1 }}
+          className="absolute right-[-100px] top-[-60px] sm:right-[-130px] sm:top-[-120px] md:right-[-300px] lg:right-[-250px] xl:right-0"
+        >
           <Image
             src="/images/platform/insights-bg.svg"
             alt="insight"
@@ -32,7 +40,7 @@ const PlatformInsightsForAll = () => {
             sizes="100vw"
             style={{ width: "auto", height: "auto" }}
           />
-        </div>
+        </motion.div>
       </div>
     </section>
   );
