@@ -16,7 +16,7 @@ const InfrastructureChart = () => {
           <div className="relative h-[255px] border-b border-l border-[#404040] xl:h-[290px]">
             <div className="absolute bottom-[-12px] left-[-12px] h-6 w-6 rounded bg-[#22CEDD]"></div>
 
-            <div className="absolute left-5 top-5 translate-x-[-30px]">
+            <div className="absolute left-5 top-5 translate-x-[-40px] lg:translate-x-[-30px]">
               <div className="inline-flex items-center justify-center">
                 <div className="transition-all duration-700 ease-in-out">
                   <Image
@@ -40,7 +40,7 @@ const InfrastructureChart = () => {
                   viewport={{ once: false, amount: 0.001 }}
                   className="!overflow-hidden whitespace-nowrap ease-out"
                 >
-                  <p className="font-britti-sans text-base font-normal text-background">
+                  <p className="font-britti-sans text-xs font-normal text-background xl:text-base">
                     Gain visibility
                   </p>
                 </motion.span>
@@ -61,7 +61,7 @@ const InfrastructureChart = () => {
         <div className="w-[20%]">
           <div className="relative h-[255px] border-b border-l border-[#404040] xl:h-[290px]">
             <div className="absolute bottom-[-12px] left-[-12px] z-30 h-6 w-6 rounded bg-[#22CEDD]"></div>
-            <div className="absolute left-5 top-5 translate-x-[-30px]">
+            <div className="absolute left-5 top-5 translate-x-[-50px] lg:translate-x-[-30px]">
               <div className="inline-flex items-center justify-center">
                 <div className="transition-all duration-700 ease-in-out">
                   <Image
@@ -85,7 +85,7 @@ const InfrastructureChart = () => {
                   viewport={{ once: false, amount: 0.001 }}
                   className="!overflow-hidden whitespace-nowrap ease-out"
                 >
-                  <p className="font-britti-sans text-base font-normal text-background">
+                  <p className="font-britti-sans text-xs font-normal text-background xl:text-base">
                     Review existing pipelines
                   </p>
                 </motion.span>
@@ -106,7 +106,7 @@ const InfrastructureChart = () => {
         <div className="relative w-[30%]">
           <div className="relative h-[255px] border-l border-[#404040] xl:h-[290px]">
             <div className="absolute bottom-[-12px] left-[-12px] z-30 h-6 w-6 rounded bg-[#22CEDD]"></div>
-            <div className="absolute left-5 top-5 translate-x-[-30px]">
+            <div className="absolute left-5 top-5 translate-x-[-55px] lg:translate-x-[-30px]">
               <div className="inline-flex items-center justify-center">
                 <div className="transition-all duration-700 ease-in-out">
                   <Image
@@ -130,7 +130,7 @@ const InfrastructureChart = () => {
                   viewport={{ once: false, amount: 0.001 }}
                   className="!overflow-hidden whitespace-nowrap ease-out"
                 >
-                  <p className="font-britti-sans text-base font-normal text-background">
+                  <p className="font-britti-sans text-xs font-normal text-background xl:text-base">
                     Develop new analyses
                   </p>
                 </motion.span>
@@ -159,7 +159,7 @@ const InfrastructureChart = () => {
         <div className="relative w-[30%]">
           <div className="relative h-[255px] border-l border-[#404040] xl:h-[290px]">
             <div className="absolute bottom-[-12px] left-[-12px] z-30 h-6 w-6 rounded bg-[#22CEDD]"></div>
-            <div className="absolute left-5 top-5 translate-x-[-65%] xl:translate-x-[-48%]">
+            <div className="absolute left-5 top-5 translate-x-[-95%] lg:translate-x-[-70%] xl:translate-x-[-48%]">
               <div className="inline-flex items-center justify-center">
                 <div className="transition-all duration-700 ease-in-out">
                   <Image
@@ -183,7 +183,7 @@ const InfrastructureChart = () => {
                   viewport={{ once: false, amount: 0.001 }}
                   className="!overflow-hidden whitespace-nowrap ease-out"
                 >
-                  <p className="font-britti-sans text-base font-normal text-background">
+                  <p className="font-britti-sans text-xs font-normal text-background xl:text-base">
                     Recognise bottlenecks
                   </p>
                 </motion.span>
@@ -212,7 +212,7 @@ const InfrastructureChart = () => {
         <div className="w-[3%]">
           <div className="relative h-[255px] border-b border-l border-[#404040] xl:h-[290px]">
             <div className="absolute bottom-[-12px] left-[-12px] z-30 h-6 w-6 rounded bg-[#22CEDD]"></div>
-            <div className="absolute right-10 top-5">
+            <div className="absolute right-0 top-5 lg:right-7 xl:right-10">
               <div className="inline-flex items-center justify-center">
                 <div className="transition-all duration-700 ease-in-out">
                   <Image
@@ -236,7 +236,7 @@ const InfrastructureChart = () => {
                   viewport={{ once: false, amount: 0.001 }}
                   className="!overflow-hidden whitespace-nowrap pr-5 ease-out"
                 >
-                  <p className="font-britti-sans text-base font-normal text-background">
+                  <p className="font-britti-sans text-xs font-normal text-background xl:text-base">
                     Optimize for speed, costs, and quality
                   </p>
                 </motion.span>
